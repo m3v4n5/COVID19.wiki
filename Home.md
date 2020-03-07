@@ -59,3 +59,5 @@ Yes, someone at the CDC documented all known styles of facial hair, including th
 ### Testing
 
 [Testing in Italy](https://www.fanpage.it/attualita/cose-e-come-si-fa-un-tampone-faringeo/): To collect specimens, apparently they do a "pharyngeal swab" (for saliva and mucus) which is quick and does not contaminate the area.  Thus, people can stand in line for rapid sample collection, and the Italians can do thousands per day.  The turnaround time in Italy and China seems to be 4-6 hours.
+
+[Viral load in swabs, Feb 19](https://www.nejm.org/doi/full/10.1056/NEJMc2001737): viral load vs. time since symptomatic

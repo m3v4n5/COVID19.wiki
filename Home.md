@@ -36,7 +36,7 @@ A useful overview.
 ***
 ### Droplets, Respirators and other Transmission Info
 
-[WHO on Rational Gear Use (PPE)](https://apps.who.int/iris/bitstream/handle/10665/331215/WHO-2019-nCov-IPCPPE_use-2020.1-eng.pdf) and [Masks](https://www.who.int/publications-detail/advice-on-the-use-of-masks-in-the-community-during-home-care-and-in-healthcare-settings-in-the-context-of-the-novel-coronavirus-(2019-ncov)-outbreak): "Based on the available evidence, the COVID-19 virus is
+[WHO Guidance](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/technical-guidance/infection-prevention-and-control) on [Rational Gear Use (PPE)](https://apps.who.int/iris/bitstream/handle/10665/331215/WHO-2019-nCov-IPCPPE_use-2020.1-eng.pdf) and [Masks](https://www.who.int/publications-detail/advice-on-the-use-of-masks-in-the-community-during-home-care-and-in-healthcare-settings-in-the-context-of-the-novel-coronavirus-(2019-ncov)-outbreak): "Based on the available evidence, the COVID-19 virus is
 transmitted between people through close contact and
 droplets, not by airborne transmission."
 

@@ -6,11 +6,11 @@
 
 [**WHO visits China**](https://www.nytimes.com/2020/03/04/health/coronavirus-china-aylward.html): many lessons learned.
 
-[Kaiser: March 5](https://khn.org/morning-breakout/lessons-from-chinas-response-aggressive-measures-work-move-medical-care-online-isolate-infected-quickly/): lessons learned in China
+[Kaiser, March 5](https://khn.org/morning-breakout/lessons-from-chinas-response-aggressive-measures-work-move-medical-care-online-isolate-infected-quickly/): lessons learned in China
 
-[NTY Feb 28](https://www.nytimes.com/interactive/2020/world/asia/china-coronavirus-contain.html): "How bad will this get" review suggests no airborne transmission.  No reference given.
+[NTY, Feb 28](https://www.nytimes.com/interactive/2020/world/asia/china-coronavirus-contain.html): "How bad will this get" review suggests no airborne transmission.  No reference given.
 
-[JAMA Net Feb 28](https://jamanetwork.com/journals/jama/fullarticle/2762510):
+[JAMA Net, Feb 28](https://jamanetwork.com/journals/jama/fullarticle/2762510):
 A useful overview.
 
 *[EMCRIT](https://emcrit.org/ibcc/covid19/)*:

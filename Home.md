@@ -8,8 +8,10 @@
 
 [Kaiser: March 5](https://khn.org/morning-breakout/lessons-from-chinas-response-aggressive-measures-work-move-medical-care-online-isolate-infected-quickly/): lessons learned in China
 
-[JAMA Net](https://jamanetwork.com/journals/jama/fullarticle/2762510):
-A useful review as of Feb 28.
+[NTY Feb 28](https://www.nytimes.com/interactive/2020/world/asia/china-coronavirus-contain.html): How bad will this get review suggests no airborne transmission.  No reference given.
+
+[JAMA Net Feb 28](https://jamanetwork.com/journals/jama/fullarticle/2762510):
+A useful overview.
 
 *[EMCRIT](https://emcrit.org/ibcc/covid19/)*:
 This seems like a useful collection of info and references.

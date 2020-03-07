@@ -37,7 +37,7 @@ A useful overview.
 
 [JAMA on Masks](https://jamanetwork.com/journals/jama/fullarticle/2762694): Makes the familiar statement that masks should not be used by healthy people, and yet should be used by healthcare workers.  In both cases this is to avoid contracting COVID19.  Unclear if the difference is a matter of training, exposure, or supply.
 
-Corona viruses in general are fragile when dry and so it is very likely that this one is only transmissible by droplets [Kate, [MDPI](https://doi.org/10.3390/v11020174), [NIH](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2863430/)].
+Kate - "Corona viruses in general are fragile when dry and so it is very likely that this one is only transmissible by droplets" [See also [MDPI](https://doi.org/10.3390/v11020174), [NIH](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2863430/)].
 
 [Commentary on aerosol transmission](https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-019-3707-y): includes review of transmission mechanisms, and desiccation of droplets to form aerosols.
 

@@ -34,7 +34,9 @@ A useful overview.
 ***
 ### Respirators and Droplets
 
-[JAMA on Masks](https://jamanetwork.com/journals/jama/fullarticle/2762694): Makes the familiar statement that masks should not be used by healthy people , and yet should be used by healthcare workers.  In both cases this is to avoid contracting COVID19.  Unclear if the difference is a matter of training, exposure, or supply.
+[JAMA on Masks](https://jamanetwork.com/journals/jama/fullarticle/2762694): Makes the familiar statement that masks should not be used by healthy people, and yet should be used by healthcare workers.  In both cases this is to avoid contracting COVID19.  Unclear if the difference is a matter of training, exposure, or supply.
+
+Corona viruses in general are fragile when dry and so it is very likely that this one is only transmissible by droplets [Kate].
 
 [Infectious droplet sizes](https://royalsocietypublishing.org/doi/10.1098/rsif.2013.0560):
 The message: it is complicated, and we don't really know what size droplets are produced or important vectors.  It is clear that large droplets (> about 50 micros) will be roughly ballistic, and thus have relatively short range (and can contaminate surfaces).  Small droplets, on the other hand, change size rapidly (in seconds) while in flight due to evaporation.  They can become stable at a small size (even sub-micron), and then float around for a while.

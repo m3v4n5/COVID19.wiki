@@ -18,7 +18,7 @@ A useful overview.
 
 [Diamond Princess](https://www.businessinsider.com/how-diamond-princess-cruise-ship-coronavirus-quarantine-went-wrong-2020-2): What went wrong?  The message: Poor hygiene in isolation allowed for slow spread.  Isolation with no hygienic measures would have been worse, but things could have been done better [JTM](https://academic.oup.com/jtm/advance-article/doi/10.1093/jtm/taaa030/5766334).
 
-[General info about Bat Coronaviruses, Jan 2019](https://www.mdpi.com/1999-4915/11/2/174/htm): some background
+[NIH](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3509683/), [MDPI](https://www.mdpi.com/1999-4915/11/2/174/htm): General info about Coronaviruses
 
 ***
 ### Journal & Society homepages on COVID-19
@@ -37,7 +37,7 @@ A useful overview.
 
 [JAMA on Masks](https://jamanetwork.com/journals/jama/fullarticle/2762694): Makes the familiar statement that masks should not be used by healthy people, and yet should be used by healthcare workers.  In both cases this is to avoid contracting COVID19.  Unclear if the difference is a matter of training, exposure, or supply.
 
-Corona viruses in general are fragile when dry and so it is very likely that this one is only transmissible by droplets [Kate].
+Corona viruses in general are fragile when dry and so it is very likely that this one is only transmissible by droplets [Kate, [MDPI](https://doi.org/10.3390/v11020174), [NIH](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2863430/)].
 
 [Commentary on aerosol transmission](https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-019-3707-y): includes review of transmission mechanisms, and desiccation of droplets to form aerosols.
 

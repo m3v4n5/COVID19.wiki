@@ -14,8 +14,7 @@
 A useful overview.
 
 *[EMCRIT](https://emcrit.org/ibcc/covid19/)*:
-This seems like a useful collection of info and references.
-The part about transmission gets to the heart of the matter we were discussing.
+A lot of information here.
 
 ***
 ### Respirators and Droplets

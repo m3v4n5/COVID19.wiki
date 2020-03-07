@@ -23,7 +23,7 @@ A useful overview.
 ***
 ### Journal & Society homepages on COVID-19
   * [CDC](https://www.cdc.gov/coronavirus/index.html)
-  * [WHO](https://www.who.int/emergencies/diseases/novel-coronavirus-2019)
+  * [WHO](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) literature search [page](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/global-research-on-novel-coronavirus-2019-ncov)
   * [JAMA](https://jamanetwork.com/journals/jama/pages/coronavirus-alert)
   * [LANCET](https://www.thelancet.com/coronavirus)
   * [NEJM](https://www.nejm.org/coronavirus)

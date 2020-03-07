@@ -32,3 +32,7 @@ N95 is the minimum requirement.  Better ones are N99, N100, P95...
 Secondary message: the seal is the whole point.  If it leaks, it won't work well.  And this is why typical "surgical masks" don't do the job.  (On the above CDC page, follow the "CFR 1910.134 Appendix B-1" link and search for "User Seal Check Procedures (Mandatory)" for more info, or checkout this [humorous CDC infographic](https://www.cdc.gov/niosh/npptl/pdfs/FacialHairWmask11282017-508.pdf).
 Yes, someone at the CDC documented all known styles of facial hair, including the Zappa, the Zorro and the Fu Manchu.)
 
+***
+[Diamond Princess](https://www.businessinsider.com/how-diamond-princess-cruise-ship-coronavirus-quarantine-went-wrong-2020-2): What went wrong?  The message: Poor hygiene in isolation allowed for slow spread.  Isolation with no hygienic measures would have been worse, but things could have been done better [JTM](https://academic.oup.com/jtm/advance-article/doi/10.1093/jtm/taaa030/5766334).
+
+

@@ -48,4 +48,7 @@ N95 is the minimum requirement.  Better ones are N99, N100, P95...
 Secondary message: the seal is the whole point.  If it leaks, it won't work well.  And this is why typical "surgical masks" don't do the job.  (On the above CDC page, follow the "CFR 1910.134 Appendix B-1" link and search for "User Seal Check Procedures (Mandatory)" for more info, or checkout this [humorous CDC infographic](https://www.cdc.gov/niosh/npptl/pdfs/FacialHairWmask11282017-508.pdf).
 Yes, someone at the CDC documented all known styles of facial hair, including the Zappa, the Zorro and the Fu Manchu.)
 
+***
+### Testing
 
+[Testing in Italy](https://www.fanpage.it/attualita/cose-e-come-si-fa-un-tampone-faringeo/): To collect specimens, apparently they do a "pharyngeal swab" (for saliva and mucus) which is quick and does not contaminate the area.  Thus, people can stand in line for rapid sample collection, and the Italians can do thousands per day.  The turnaround time in Italy and China seems to be 4-6 hours.

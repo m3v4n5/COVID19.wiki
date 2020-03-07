@@ -8,16 +8,33 @@
 
 [Kaiser, March 5](https://khn.org/morning-breakout/lessons-from-chinas-response-aggressive-measures-work-move-medical-care-online-isolate-infected-quickly/): lessons learned in China
 
-[NTY, Feb 28](https://www.nytimes.com/interactive/2020/world/asia/china-coronavirus-contain.html): "How bad will this get" review suggests no airborne transmission.  No reference given.
+[EMCRIT](https://emcrit.org/ibcc/covid19/):
+A lot of information here.
 
 [JAMA Net, Feb 28](https://jamanetwork.com/journals/jama/fullarticle/2762510):
 A useful overview.
 
-*[EMCRIT](https://emcrit.org/ibcc/covid19/)*:
-A lot of information here.
+[NTY, Feb 28](https://www.nytimes.com/interactive/2020/world/asia/china-coronavirus-contain.html): "How bad will this get" review suggests no airborne transmission.  No reference given.
+
+[Diamond Princess](https://www.businessinsider.com/how-diamond-princess-cruise-ship-coronavirus-quarantine-went-wrong-2020-2): What went wrong?  The message: Poor hygiene in isolation allowed for slow spread.  Isolation with no hygienic measures would have been worse, but things could have been done better [JTM](https://academic.oup.com/jtm/advance-article/doi/10.1093/jtm/taaa030/5766334).
+
+***
+
+### Journal & Society homepages on COVID-19
+  * [CDC](https://www.cdc.gov/coronavirus/index.html)
+  * [JAMA](https://jamanetwork.com/journals/jama/pages/coronavirus-alert)
+  * [LANCET](https://www.thelancet.com/coronavirus)
+  * [NEJM](https://www.nejm.org/coronavirus)
+  * [BMJ](https://www.bmj.com/coronavirus)
+  * [ESICM](https://www.esicm.org/resources/coronavirus-public-health-emergency/)
+  * [AMA](https://www.ama-assn.org/topics/coronavirus-covid-19)
+
+[COVID-19 Activity Map](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
 
 ***
 ### Respirators and Droplets
+
+[JAMA on Masks](https://jamanetwork.com/journals/jama/fullarticle/2762694): Makes the familiar statement that masks should not be used by healthy people , and yet should be used by healthcare workers.  In both cases this is to avoid contracting COVID19.  Unclear if the difference is a matter of training, exposure, or supply.
 
 [Infectious droplet sizes](https://royalsocietypublishing.org/doi/10.1098/rsif.2013.0560):
 The message: it is complicated, and we don't really know what size droplets are produced or important vectors.  It is clear that large droplets (> about 50 micros) will be roughly ballistic, and thus have relatively short range (and can contaminate surfaces).  Small droplets, on the other hand, change size rapidly (in seconds) while in flight due to evaporation.  They can become stable at a small size (even sub-micron), and then float around for a while.
@@ -30,8 +47,5 @@ N95 is the minimum requirement.  Better ones are N99, N100, P95...
 
 Secondary message: the seal is the whole point.  If it leaks, it won't work well.  And this is why typical "surgical masks" don't do the job.  (On the above CDC page, follow the "CFR 1910.134 Appendix B-1" link and search for "User Seal Check Procedures (Mandatory)" for more info, or checkout this [humorous CDC infographic](https://www.cdc.gov/niosh/npptl/pdfs/FacialHairWmask11282017-508.pdf).
 Yes, someone at the CDC documented all known styles of facial hair, including the Zappa, the Zorro and the Fu Manchu.)
-
-***
-[Diamond Princess](https://www.businessinsider.com/how-diamond-princess-cruise-ship-coronavirus-quarantine-went-wrong-2020-2): What went wrong?  The message: Poor hygiene in isolation allowed for slow spread.  Isolation with no hygienic measures would have been worse, but things could have been done better [JTM](https://academic.oup.com/jtm/advance-article/doi/10.1093/jtm/taaa030/5766334).
 
 

@@ -23,6 +23,7 @@ A useful overview.
 ***
 ### Journal & Society homepages on COVID-19
   * [CDC](https://www.cdc.gov/coronavirus/index.html)
+  * [WHO](https://www.who.int/emergencies/diseases/novel-coronavirus-2019)
   * [JAMA](https://jamanetwork.com/journals/jama/pages/coronavirus-alert)
   * [LANCET](https://www.thelancet.com/coronavirus)
   * [NEJM](https://www.nejm.org/coronavirus)
@@ -34,6 +35,10 @@ A useful overview.
 
 ***
 ### Droplets, Respirators and other Transmission Info
+
+[WHO on Rational Gear Use (PPE)](https://apps.who.int/iris/bitstream/handle/10665/331215/WHO-2019-nCov-IPCPPE_use-2020.1-eng.pdf) and [Masks](https://www.who.int/publications-detail/advice-on-the-use-of-masks-in-the-community-during-home-care-and-in-healthcare-settings-in-the-context-of-the-novel-coronavirus-(2019-ncov)-outbreak): "Based on the available evidence, the COVID-19 virus is
+transmitted between people through close contact and
+droplets, not by airborne transmission."
 
 [JAMA on Masks](https://jamanetwork.com/journals/jama/fullarticle/2762694): Makes the familiar statement that masks should not be used by healthy people, and yet should be used by healthcare workers.  In both cases this is to avoid contracting COVID19.  Unclear if the difference is a matter of training, exposure, or supply.
 

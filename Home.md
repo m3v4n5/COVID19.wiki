@@ -16,7 +16,7 @@ A useful overview.
 
 [NTY, Feb 28](https://www.nytimes.com/interactive/2020/world/asia/china-coronavirus-contain.html): "How bad will this get" review suggests no airborne transmission.  No reference given.
 
-[Diamond Princess](https://www.businessinsider.com/how-diamond-princess-cruise-ship-coronavirus-quarantine-went-wrong-2020-2): What went wrong?  The message: Poor hygiene in isolation allowed for slow spread.  Isolation with no hygienic measures would have been worse, but things could have been done better [JTM](https://academic.oup.com/jtm/advance-article/doi/10.1093/jtm/taaa030/5766334).
+[Diamond Princess](https://www.businessinsider.com/how-diamond-princess-cruise-ship-coronavirus-quarantine-went-wrong-2020-2): What went wrong?  The message: Poor hygiene in isolation allowed for slow spread.  Isolation with no hygienic measures would have been worse, but things could have been done better [[JTM](https://academic.oup.com/jtm/advance-article/doi/10.1093/jtm/taaa030/5766334)].
 
 [NIH](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3509683/), [MDPI](https://www.mdpi.com/1999-4915/11/2/174/htm): General info about Coronaviruses
 

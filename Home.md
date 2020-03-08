@@ -56,7 +56,7 @@ The message: it is complicated, and we don't really know what size droplets are 
 N95 respirators are required if you are dealing with airborne (i.e., sub-10 micron) droplets.  Most other improvised respirators are not worth the trouble.
 
 [Respirator Types](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html):
-N95 is the minimum requirement for airborne protection.  Better ones are N99, N100, P95...
+N95 is the minimum requirement for airborne protection.  Better ones are N99, N100, P95... where the number refers to the fraction of 0.3 micron (and above) particles removed.  P types also remove oils.
 
 Secondary message: the seal is the whole point.  If it leaks, it won't work well.  And this is why typical "surgical masks" don't do the job.  (On the above CDC page, follow the "CFR 1910.134 Appendix B-1" link and search for "User Seal Check Procedures (Mandatory)" for more info, or checkout this [humorous CDC infographic](https://www.cdc.gov/niosh/npptl/pdfs/FacialHairWmask11282017-508.pdf).
 Yes, someone at the CDC documented all known styles of facial hair, including the Zappa, the Zorro and the Fu Manchu.)

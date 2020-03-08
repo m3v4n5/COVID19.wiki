@@ -20,6 +20,9 @@ A useful overview.
 
 [NIH](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3509683/), [MDPI](https://www.mdpi.com/1999-4915/11/2/174/htm): General info about Coronaviruses
 
+[Johns Hopkins](https://systems.jhu.edu/research/public-health/ncov/) [COVID-19 Map](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
+
+
 ***
 ### Journal & Society homepages on COVID-19
   * [CDC](https://www.cdc.gov/coronavirus/index.html)
@@ -31,14 +34,12 @@ A useful overview.
   * [ESICM](https://www.esicm.org/resources/coronavirus-public-health-emergency/)
   * [AMA](https://www.ama-assn.org/topics/coronavirus-covid-19)
 
-[COVID-19 Activity Map](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
-
 ***
 ### Droplets, Respirators and other Transmission Info
 
 [WHO Guidance](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/technical-guidance/infection-prevention-and-control) on [Rational Gear Use (PPE)](https://apps.who.int/iris/bitstream/handle/10665/331215/WHO-2019-nCov-IPCPPE_use-2020.1-eng.pdf) and [Masks](https://www.who.int/publications-detail/advice-on-the-use-of-masks-in-the-community-during-home-care-and-in-healthcare-settings-in-the-context-of-the-novel-coronavirus-(2019-ncov)-outbreak): "Based on the available evidence, the COVID-19 virus is
 transmitted between people through close contact and
-droplets, not by airborne transmission."
+droplets, not by airborne transmission." No reference given.
 
 [JAMA on Masks](https://jamanetwork.com/journals/jama/fullarticle/2762694): Makes the familiar statement that masks should not be used by healthy people, and yet should be used by healthcare workers.  In both cases this is to avoid contracting COVID19.  Unclear if the difference is a matter of training, exposure, or supply.
 

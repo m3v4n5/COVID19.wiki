@@ -62,7 +62,9 @@ Secondary message: the seal is the whole point.  If it leaks, it won't work well
 Yes, someone at the CDC documented all known styles of facial hair, including the Zappa, the Zorro and the Fu Manchu.)
 
 ***
-### Testing
+### Testing and Containment
+
+[Feasibility of controlling COVID-19 outbreaks by isolation of cases and contacts, Feb 28](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(20)30074-7/fulltext): A mathematical approach to understanding what might work.  The message:"The effectiveness of isolation of cases and contacts to control outbreaks of COVID-19 depends on the precise characteristics of transmission, which remain unclear at the present time. Using the current best understanding, around 80% of symptomatic contacts must be traced and isolated to control over 80% of outbreaks in the model. Future research on the transmission characteristics could improve precision on control estimates."
 
 [Testing in Italy](https://www.fanpage.it/attualita/cose-e-come-si-fa-un-tampone-faringeo/): To collect specimens, apparently they do a "pharyngeal swab" (for saliva and mucus) which is quick and does not contaminate the area.  Thus, people can stand in line for rapid sample collection, and the Italians can do thousands per day.  The turnaround time in Italy and China seems to be 4-6 hours.
 

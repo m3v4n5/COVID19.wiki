@@ -2,7 +2,7 @@
 
 
 ***
-### What is Known Reviews
+### General Info
 
 [**WHO visits China**](https://www.nytimes.com/2020/03/04/health/coronavirus-china-aylward.html): many lessons learned.
 
@@ -16,23 +16,25 @@ A useful overview.
 
 [NTY, Feb 28](https://www.nytimes.com/interactive/2020/world/asia/china-coronavirus-contain.html): "How bad will this get" review suggests no airborne transmission.  No reference given.
 
-[Diamond Princess](https://www.businessinsider.com/how-diamond-princess-cruise-ship-coronavirus-quarantine-went-wrong-2020-2): What went wrong?  The message: Poor hygiene in isolation allowed for slow spread.  Isolation with no hygienic measures would have been worse, but things could have been done better [[JTM](https://academic.oup.com/jtm/advance-article/doi/10.1093/jtm/taaa030/5766334)].
-
 [NIH](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3509683/), [MDPI](https://www.mdpi.com/1999-4915/11/2/174/htm): General info about Coronaviruses
+
+***
+### FAQ
 
 [Johns Hopkins](https://systems.jhu.edu/research/public-health/ncov/) [COVID-19 Map](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
 
+[Fatality vs. Age](https://www.medrxiv.org/content/10.1101/2020.03.04.20031104v1): the message is that this looks bad for the elderly, reaching 36% fatality rate for people over 80.
+
+[Diamond Princess](https://www.businessinsider.com/how-diamond-princess-cruise-ship-coronavirus-quarantine-went-wrong-2020-2): What went wrong?  The message: Poor hygiene in isolation allowed for slow spread.  Isolation with no hygienic measures would have been worse, but things could have been done better [[JTM](https://academic.oup.com/jtm/advance-article/doi/10.1093/jtm/taaa030/5766334)].
 
 ***
-### Journal & Society homepages on COVID-19
-  * [CDC](https://www.cdc.gov/coronavirus/index.html)
-  * [WHO](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) literature search [page](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/global-research-on-novel-coronavirus-2019-ncov)
-  * [JAMA](https://jamanetwork.com/journals/jama/pages/coronavirus-alert)
-  * [LANCET](https://www.thelancet.com/coronavirus)
-  * [NEJM](https://www.nejm.org/coronavirus)
-  * [BMJ](https://www.bmj.com/coronavirus)
-  * [ESICM](https://www.esicm.org/resources/coronavirus-public-health-emergency/)
-  * [AMA](https://www.ama-assn.org/topics/coronavirus-covid-19)
+### Testing and Containment
+
+[Feasibility of controlling COVID-19 outbreaks by isolation of cases and contacts, Feb 28](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(20)30074-7/fulltext): A mathematical approach to understanding what might work.  The message:"The effectiveness of isolation of cases and contacts to control outbreaks of COVID-19 depends on the precise characteristics of transmission, which remain unclear at the present time. Using the current best understanding, around 80% of symptomatic contacts must be traced and isolated to control over 80% of outbreaks in the model. Future research on the transmission characteristics could improve precision on control estimates."
+
+[Testing in Italy](https://www.fanpage.it/attualita/cose-e-come-si-fa-un-tampone-faringeo/): To collect specimens, apparently they do a "pharyngeal swab" (for saliva and mucus) which is quick and does not contaminate the area.  Thus, people can stand in line for rapid sample collection, and the Italians can do thousands per day.  The turnaround time in Italy and China seems to be 4-6 hours.
+
+[Viral load in swabs, Feb 19](https://www.nejm.org/doi/full/10.1056/NEJMc2001737): viral load vs. time since symptomatic
 
 ***
 ### Droplets, Respirators and other Transmission Info
@@ -62,10 +64,13 @@ Secondary message: the seal is the whole point.  If it leaks, it won't work well
 Yes, someone at the CDC documented all known styles of facial hair, including the Zappa, the Zorro and the Fu Manchu.)
 
 ***
-### Testing and Containment
+### Journal & Society homepages on COVID-19
+  * [CDC](https://www.cdc.gov/coronavirus/index.html)
+  * [WHO](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) literature search [page](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/global-research-on-novel-coronavirus-2019-ncov)
+  * [JAMA](https://jamanetwork.com/journals/jama/pages/coronavirus-alert)
+  * [LANCET](https://www.thelancet.com/coronavirus)
+  * [NEJM](https://www.nejm.org/coronavirus)
+  * [BMJ](https://www.bmj.com/coronavirus)
+  * [ESICM](https://www.esicm.org/resources/coronavirus-public-health-emergency/)
+  * [AMA](https://www.ama-assn.org/topics/coronavirus-covid-19)
 
-[Feasibility of controlling COVID-19 outbreaks by isolation of cases and contacts, Feb 28](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(20)30074-7/fulltext): A mathematical approach to understanding what might work.  The message:"The effectiveness of isolation of cases and contacts to control outbreaks of COVID-19 depends on the precise characteristics of transmission, which remain unclear at the present time. Using the current best understanding, around 80% of symptomatic contacts must be traced and isolated to control over 80% of outbreaks in the model. Future research on the transmission characteristics could improve precision on control estimates."
-
-[Testing in Italy](https://www.fanpage.it/attualita/cose-e-come-si-fa-un-tampone-faringeo/): To collect specimens, apparently they do a "pharyngeal swab" (for saliva and mucus) which is quick and does not contaminate the area.  Thus, people can stand in line for rapid sample collection, and the Italians can do thousands per day.  The turnaround time in Italy and China seems to be 4-6 hours.
-
-[Viral load in swabs, Feb 19](https://www.nejm.org/doi/full/10.1056/NEJMc2001737): viral load vs. time since symptomatic

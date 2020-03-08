@@ -1,4 +1,4 @@
-## Welcome to the COVID19 wiki!
+## Welcome to the COVID-19
 
 
 ***

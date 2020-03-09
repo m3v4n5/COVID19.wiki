@@ -1,5 +1,9 @@
 ## Welcome to the COVID-19 wiki
 
+***
+### News
+
+[NTY Update, March 9](https://www.nytimes.com/2020/03/08/health/coronavirus-spread-united-states.html?action=click&module=Spotlight&pgtype=Homepage)
 
 ***
 ### General Info

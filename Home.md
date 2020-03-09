@@ -55,7 +55,7 @@ droplets, not by airborne transmission." No reference given.
 
 Kate - "Corona viruses in general are fragile when dry and so it is very likely that this one is only transmissible by droplets" [See also [MDPI](https://doi.org/10.3390/v11020174), [NIH](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2863430/)].
 
-[Wuhan Bus Study](https://www.scmp.com/news/china/science/article/3074351/coronavirus-can-travel-twice-far-official-safe-distance-and-stay): Claims that transmission is aerosol.
+[Wuhan Bus Study, Mar 6](https://www.scmp.com/news/china/science/article/3074351/coronavirus-can-travel-twice-far-official-safe-distance-and-stay): Claims that transmission is aerosol, but the study appears to ignore fomites (transmission via surfaces).
 
 [Commentary on aerosol transmission](https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-019-3707-y): includes review of transmission mechanisms, and desiccation of droplets to form aerosols.
 

@@ -40,6 +40,8 @@ A useful overview.
 
 [Viral load in swabs, Feb 19](https://www.nejm.org/doi/full/10.1056/NEJMc2001737): viral load vs. time since symptomatic
 
+[UK General Info, March 9](https://www.bbc.com/news/health-51711227): At the bottom, they include "drive-thru" testing!
+
 ***
 ### Droplets, Respirators and other Transmission Info
 
@@ -52,6 +54,8 @@ droplets, not by airborne transmission." No reference given.
 [JAMA on Masks](https://jamanetwork.com/journals/jama/fullarticle/2762694): Makes the familiar statement that masks should not be used by healthy people, and yet should be used by healthcare workers.  In both cases this is to avoid contracting COVID19.  Unclear if the difference is a matter of training, exposure, or supply.
 
 Kate - "Corona viruses in general are fragile when dry and so it is very likely that this one is only transmissible by droplets" [See also [MDPI](https://doi.org/10.3390/v11020174), [NIH](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2863430/)].
+
+[Wuhan Bus Study](https://www.scmp.com/news/china/science/article/3074351/coronavirus-can-travel-twice-far-official-safe-distance-and-stay): Claims that transmission is aerosol.
 
 [Commentary on aerosol transmission](https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-019-3707-y): includes review of transmission mechanisms, and desiccation of droplets to form aerosols.
 

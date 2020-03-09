@@ -39,7 +39,7 @@ A useful overview.
 ***
 ### Droplets, Respirators and other Transmission Info
 
-*Top Level Summary*: If you accept that this virus is not transmitted via an airborne path (long range, sub-10-micron particles), which seems likely, then go with a surgical mask (and eye protection) and wash/disinfect your hands frequently.  However, if you want to protect yourself against airborne transmission, you will need a N95 or better mask and you will have to use it well.
+*Top Level Summary*: If you accept that this virus is not transmitted via an airborne path (long range, sub-10-micron particles), which seems likely, then go with a surgical mask (and eye protection) and wash/disinfect your hands frequently, and avoid touching your face.  However, if you want to protect yourself against airborne transmission, you will need a N95 or better mask and you will have to use it well.
 
 [WHO Guidance](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/technical-guidance/infection-prevention-and-control) on [Rational Gear Use (PPE)](https://apps.who.int/iris/bitstream/handle/10665/331215/WHO-2019-nCov-IPCPPE_use-2020.1-eng.pdf) and [Masks](https://www.who.int/publications-detail/advice-on-the-use-of-masks-in-the-community-during-home-care-and-in-healthcare-settings-in-the-context-of-the-novel-coronavirus-(2019-ncov)-outbreak): "Based on the available evidence, the COVID-19 virus is
 transmitted between people through close contact and

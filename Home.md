@@ -1,4 +1,4 @@
-## Welcome to the [SARS-CoV-2](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/technical-guidance/naming-the-coronavirus-disease-(covid-2019)-and-the-virus-that-causes-it) (aka COVID-19, or simply coronavirus) wiki
+## [SARS-CoV-2](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/technical-guidance/naming-the-coronavirus-disease-(covid-2019)-and-the-virus-that-causes-it) (aka COVID-19, or simply coronavirus) Info
 
 ***
 ### News

@@ -40,6 +40,8 @@ A useful overview.
 
 [Viral load in swabs, Feb 19](https://www.nejm.org/doi/full/10.1056/NEJMc2001737): viral load vs. time since symptomatic
 
+[Swabs vs. other tests, Feb 17](https://www.tandfonline.com/doi/full/10.1080/22221751.2020.1729071): the message is that oral swabs are not the best, and that fecal transmission can happen before and after symptoms (and after oral swabs test negative).
+
 [UK General Info, March 9](https://www.bbc.com/news/health-51711227): At the bottom, they include "drive-thru" testing!
 
 ***

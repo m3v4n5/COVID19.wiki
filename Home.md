@@ -67,7 +67,7 @@ Kate - "Corona viruses in general are fragile when dry and so it is very likely 
 The message: it is complicated, and we don't really know what size droplets are produced or important vectors.  It is clear that large droplets (> about 50 micros) will be roughly ballistic, and thus have relatively short range (and can contaminate surfaces).  Small droplets, on the other hand, change size rapidly (in seconds) while in flight due to evaporation.  They can become stable at a small size (even sub-micron), and then float around for a while.
 
 [Improvised respirators from 2010 (post-SARS)](https://academic.oup.com/annweh/article/54/7/789/202744):
-N95 respirators are required if you are dealing with airborne (i.e., sub-10 micron) droplets.  Most other improvised respirators are not worth the trouble.
+N95 respirators are required if you are dealing with airborne (i.e., sub-10 micron) droplets.  Improvised respirators generally do nothing for these small floating "droplet nuclei".
 
 [Respirator Types](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html):
 N95 is the minimum requirement for airborne protection.  Better ones are N99, N100, P95... where the number refers to the fraction of 0.3 micron (and above) particles removed.  P types also remove oils.

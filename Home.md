@@ -3,6 +3,8 @@
 ***
 ### News
 
+[Pueyo - true vs. known cases](https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca): with a 6 day doubling time, a 17 day delay from infection to death, and a 1% fatality rate, every fatality represents 800 true cases in the community.
+
 [Stat - pressure on US healthcare, March 11](https://www.statnews.com/2020/03/10/simple-math-alarming-answers-covid-19/): their math says that by early May, if not before, we will running out of hospital beds.
 
 [NTY Update, March 9](https://www.nytimes.com/2020/03/08/health/coronavirus-spread-united-states.html?action=click&module=Spotlight&pgtype=Homepage)

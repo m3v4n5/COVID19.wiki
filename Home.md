@@ -3,6 +3,8 @@
 ***
 ### News
 
+[Stat - pressure on healthcare in the US, March 11](https://www.statnews.com/2020/03/10/simple-math-alarming-answers-covid-19/): their math says that by early May, if not before, we will running out of hospital beds.
+
 [NTY Update, March 9](https://www.nytimes.com/2020/03/08/health/coronavirus-spread-united-states.html?action=click&module=Spotlight&pgtype=Homepage)
 
 ***

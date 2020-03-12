@@ -65,7 +65,7 @@ Kate - "Corona viruses in general are fragile when dry and so it is very likely 
 
 [Commentary on aerosol transmission](https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-019-3707-y): includes review of transmission mechanisms, and desiccation of droplets to form aerosols.
 
-[Survival of SARS coronavirus from 2010](https://academic.oup.com/cid/article/41/7/e67/310340): study of virus longevity on various surfaces
+[SARS-CoV-2 on Surfaces: review](https://www.journalofhospitalinfection.com/article/S0195-6701(20)30046-3/fulltext): figure a week to be safe.  And here is an older study of [SAR1 from 2010](https://academic.oup.com/cid/article/41/7/e67/310340).
 
 [Infectious droplet sizes](https://royalsocietypublishing.org/doi/10.1098/rsif.2013.0560):
 The message: it is complicated, and we don't really know what size droplets are produced or important vectors.  It is clear that large droplets (> about 50 micros) will be roughly ballistic, and thus have relatively short range (and can contaminate surfaces).  Small droplets, on the other hand, change size rapidly (in seconds) while in flight due to evaporation.  They can become stable at a small size (even sub-micron), and then float around for a while.

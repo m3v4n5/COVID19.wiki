@@ -3,7 +3,9 @@
 ***
 ### News
 
-[NEJM Viral Half-lifes](https://www.nejm.org/doi/full/10.1056/NEJMc2004973): implies that aerosols are a problem. $#!%.
+[NPR Viral Half-life](https://www.npr.org/sections/health-shots/2020/03/14/811609026/the-new-coronavirus-can-live-on-surfaces-for-2-3-days-heres-how-to-clean-them): how to clean
+
+[NEJM Viral Half-life](https://www.nejm.org/doi/full/10.1056/NEJMc2004973): implies that aerosols are a problem. $#!%.
 
 [NYT Spread Prediction](https://www.nytimes.com/interactive/2020/03/20/us/coronavirus-model-us-outbreak.html): check back and see how we are doing.
 

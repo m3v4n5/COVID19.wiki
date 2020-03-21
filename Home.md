@@ -37,7 +37,7 @@ A useful overview.
 
 [Diamond Princess](https://www.businessinsider.com/how-diamond-princess-cruise-ship-coronavirus-quarantine-went-wrong-2020-2): What went wrong?  The message: Poor hygiene in isolation allowed for slow spread.  Isolation with no hygienic measures would have been worse, but things could have been done better [[JTM](https://academic.oup.com/jtm/advance-article/doi/10.1093/jtm/taaa030/5766334)].
 
-[A few words from Chris Beyrer](Chris_Beyrer_email): and a video out of China from the CROI conference.
+[A few words from Chris Beyrer](Chris_Beyrer_email): and a [video presentation](https://special.croi.capitalreach.com/) out of China from the CROI conference.
 
 ***
 ### Testing and Containment

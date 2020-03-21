@@ -98,3 +98,6 @@ Yes, someone at the CDC documented all known styles of facial hair, including th
   * [ESICM](https://www.esicm.org/resources/coronavirus-public-health-emergency/)
   * [AMA](https://www.ama-assn.org/topics/coronavirus-covid-19)
 
+### Other People's Research Pages
+
+  * [Peter Fisher](http://fisherp.scripts.mit.edu/wordpress/?page_id=849) and [email blog](http://fisherp.scripts.mit.edu/wordpress/)

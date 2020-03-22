@@ -45,6 +45,8 @@ A useful overview.
 
 [A few words from Chris Beyrer](Chris_Beyrer_email): and a [video presentation](https://special.croi.capitalreach.com/) out of China from the CROI conference.
 
+[A few words from Scott Kemp (March 21)](Scott_Kemp_Mar21): a lot of good reference links
+
 ***
 ### Testing and Containment
 

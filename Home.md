@@ -32,6 +32,11 @@ A useful overview.
 
 [NIH](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3509683/), [MDPI](https://www.mdpi.com/1999-4915/11/2/174/htm): General info about Coronaviruses
 
+
+[Harvard Medical School curriculum](https://docs.google.com/document/d/13JfRRw1GEIKz4JCde8WcQBCHnu-7nn11P_z0dHov1eA/preview): plan is to keep this updated on Fridays with new findings and protocols. Well references with embedded links.  Pages 22, 27 and 32 of Module 1 were most interesting summaries of new results for me. There are multiple modules (4), and I recommend 1 and 3.
+
+[Phylogenetic analysis of the virus and its global spread](https://nextstrain.org/ncov):  The [narrative slide deck](https://nextstrain.org/ncov) they created is maybe more approachable while still allowing you to interact with the data.
+
 ***
 ### FAQ
 

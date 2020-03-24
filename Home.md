@@ -7,8 +7,6 @@
 
 [NEJM Viral Half-life](https://www.nejm.org/doi/full/10.1056/NEJMc2004973): implies that aerosols are a problem. $#!%.
 
-[NYT Spread Prediction](https://www.nytimes.com/interactive/2020/03/20/us/coronavirus-model-us-outbreak.html): check back and see how we are doing.  Breakdown by state at [COVID Act Now](https://covidactnow.org/).
-
 [Pueyo - true vs. known cases](https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca): with a 6 day doubling time, a 17 day delay from infection to death, and a 1% fatality rate, every fatality represents 800 true cases in the community.
 
 [Stat - pressure on US healthcare, March 11](https://www.statnews.com/2020/03/10/simple-math-alarming-answers-covid-19/): their math says that by early May, if not before, we will running out of hospital beds.
@@ -18,39 +16,36 @@
 ***
 ### General Info
 
-[**WHO visits China**](https://www.nytimes.com/2020/03/04/health/coronavirus-china-aylward.html): many lessons learned.
+Updated Regularly:
+  * [Situation Reports](http://www.centerforhealthsecurity.org/resources/COVID-19/COVID-19-SituationReports.html): Daily summaries of news around the world
+  * [Harvard Medical School curriculum](https://docs.google.com/document/d/13JfRRw1GEIKz4JCde8WcQBCHnu-7nn11P_z0dHov1eA/preview): plan is to keep this updated on Fridays with new findings and protocols. Well references with embedded links.  Pages 22, 27 and 32 of Module 1 were most interesting summaries of new results for me. There are multiple modules (4), and I recommend 1 and 3.
+  * [Phylogenetic analysis of the virus and its global spread](https://nextstrain.org/ncov):  The [narrative slide deck](https://nextstrain.org/ncov) they created is maybe more approachable while still allowing you to interact with the data.
 
-[Kaiser, March 5](https://khn.org/morning-breakout/lessons-from-chinas-response-aggressive-measures-work-move-medical-care-online-isolate-infected-quickly/): lessons learned in China
-
-[EMCRIT](https://emcrit.org/ibcc/covid19/):
-A lot of information here.
-
-[JAMA, Feb 28](https://jamanetwork.com/journals/jama/fullarticle/2762510):
-A useful overview.
-
-[NTY, Feb 28](https://www.nytimes.com/interactive/2020/world/asia/china-coronavirus-contain.html): "How bad will this get" review suggests no airborne transmission.  No reference given.
-
-[NIH](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3509683/), [MDPI](https://www.mdpi.com/1999-4915/11/2/174/htm): General info about Coronaviruses
+Maps and Graphs:
+  * [COVID Tracking USA](https://covidtracking.com/data/): total and state-by-state breakdown
+  * [Johns Hopkins](https://systems.jhu.edu/research/public-health/ncov/) [COVID-19 Map](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
+  * [Action Tracker](https://www.aei.org/covid-2019-action-tracker/): Map/summary of mitigation strategies in the US, by state and sometimes by city
+  * [COVID Graph](https://www.covidgraph.com/p/coronavirus.html):  Mostly repeat information from other sites, but the age repartition by country (China, Italy, Spain) I haven't found elsewhere. There are also some charts for symptoms and comorbidities using Italy data
+  * [NYT Spread Prediction](https://www.nytimes.com/interactive/2020/03/20/us/coronavirus-model-us-outbreak.html): check back and see how we are doing.  Breakdown by state at [COVID Act Now](https://covidactnow.org/).
 
 
-[Harvard Medical School curriculum](https://docs.google.com/document/d/13JfRRw1GEIKz4JCde8WcQBCHnu-7nn11P_z0dHov1eA/preview): plan is to keep this updated on Fridays with new findings and protocols. Well references with embedded links.  Pages 22, 27 and 32 of Module 1 were most interesting summaries of new results for me. There are multiple modules (4), and I recommend 1 and 3.
 
-[Phylogenetic analysis of the virus and its global spread](https://nextstrain.org/ncov):  The [narrative slide deck](https://nextstrain.org/ncov) they created is maybe more approachable while still allowing you to interact with the data.
+Background Info:
+  * [**WHO visits China**](https://www.nytimes.com/2020/03/04/health/coronavirus-china-aylward.html): many lessons learned.
+  * [Kaiser, March 5](https://khn.org/morning-breakout/lessons-from-chinas-response-aggressive-measures-work-move-medical-care-online-isolate-infected-quickly/): lessons learned in China
+  * [EMCRIT](https://emcrit.org/ibcc/covid19/): A lot of information here.
+  * [JAMA, Feb 28](https://jamanetwork.com/journals/jama/fullarticle/2762510): A useful overview.
+  * [NIH](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3509683/), [MDPI](https://www.mdpi.com/1999-4915/11/2/174/htm): General info about Coronaviruses
+  * [A few words from Scott Kemp (March 21)](Scott_Kemp_Mar21): a lot of good reference links
+  * [A few words from Chris Beyrer](Chris_Beyrer_email): and a [video presentation](https://special.croi.capitalreach.com/) out of China from the CROI conference.
 
 ***
 ### FAQ
-
-[Johns Hopkins](https://systems.jhu.edu/research/public-health/ncov/) [COVID-19 Map](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
-
-[COVID Tracking USA](https://covidtracking.com/data/): total and state-by-state breakdown
 
 [Fatality vs. Age](https://www.medrxiv.org/content/10.1101/2020.03.04.20031104v1): the message is that this looks bad for the elderly, reaching 36% fatality rate for people over 80.
 
 [Diamond Princess](https://www.businessinsider.com/how-diamond-princess-cruise-ship-coronavirus-quarantine-went-wrong-2020-2): What went wrong?  The message: Poor hygiene in isolation allowed for slow spread.  Isolation with no hygienic measures would have been worse, but things could have been done better [[JTM](https://academic.oup.com/jtm/advance-article/doi/10.1093/jtm/taaa030/5766334)].
 
-[A few words from Chris Beyrer](Chris_Beyrer_email): and a [video presentation](https://special.croi.capitalreach.com/) out of China from the CROI conference.
-
-[A few words from Scott Kemp (March 21)](Scott_Kemp_Mar21): a lot of good reference links
 
 ***
 ### Testing and Containment
@@ -64,6 +59,9 @@ A useful overview.
 [Swabs vs. other tests, Feb 17](https://www.tandfonline.com/doi/full/10.1080/22221751.2020.1729071): the message is that oral swabs are not the best, and that fecal transmission can happen before and after symptoms (and after oral swabs test negative).
 
 [UK General Info, March 9](https://www.bbc.com/news/health-51711227): At the bottom, they include "drive-thru" testing!
+
+[NTY, Feb 28](https://www.nytimes.com/interactive/2020/world/asia/china-coronavirus-contain.html): "How bad will this get" review suggests no airborne transmission.  No reference given.
+
 
 ***
 ### Droplets, Respirators and other Transmission Info

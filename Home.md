@@ -7,7 +7,7 @@
 
 [NEJM Viral Half-life](https://www.nejm.org/doi/full/10.1056/NEJMc2004973): implies that aerosols are a problem. $#!%.
 
-[NYT Spread Prediction](https://www.nytimes.com/interactive/2020/03/20/us/coronavirus-model-us-outbreak.html): check back and see how we are doing.
+[NYT Spread Prediction](https://www.nytimes.com/interactive/2020/03/20/us/coronavirus-model-us-outbreak.html): check back and see how we are doing.  Breakdown by state at [COVID Act Now](https://covidactnow.org/).
 
 [Pueyo - true vs. known cases](https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca): with a 6 day doubling time, a 17 day delay from infection to death, and a 1% fatality rate, every fatality represents 800 true cases in the community.
 

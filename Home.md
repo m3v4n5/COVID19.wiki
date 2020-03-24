@@ -3,6 +3,8 @@
 ***
 ### News
 
+[On the Front Line in NYC, March 24](https://mobile.twitter.com/Craig_A_Spencer/status/1242302400762908685): OMG.  This is going to get very bad.
+
 [Loss of Smell](https://www.nytimes.com/2020/03/22/health/coronavirus-symptoms-smell-taste.html): a telltale symptom of COVID-19?
 
 [NPR Viral Half-life](https://www.npr.org/sections/health-shots/2020/03/14/811609026/the-new-coronavirus-can-live-on-surfaces-for-2-3-days-heres-how-to-clean-them): how to clean

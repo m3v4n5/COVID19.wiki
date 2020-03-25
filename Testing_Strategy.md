@@ -10,7 +10,7 @@
   * **Do we need different data?** If your tests are currently slow and insensitive (i.e., a single OP or NP PCR), then yes.  This gets to the objectives listed above.
   * **What would be the critical data?** This gets to the objectives listed above.
   * **Is there a role for rapid testing?** Yes.  See objectives.
-  * **What is the best way to validate new tests?**  To the degree possible, perform multiple tests on each patient at multiple times (and record all the results).  The PCR tests are very specific (few false positives), so PCR positive results will allow you to evaluate the sensitivity of the new test.  Since most of these tests are at least fairly sensitive, the specificity of test can be found from the number of times it produces the only positive result (which is presumably a false positive if all other test are negative).  I'm sure I can ask someone here at MIT to produce a full statistical analysis of how this could work.
+  * **What is the best way to validate new tests?**  To the degree possible, perform multiple tests on each patient at multiple times (and record all the results).  The PCR tests are very specific (few false positives), so PCR positive results will allow you to evaluate the sensitivity of the new test.  Since most of these tests are at least fairly sensitive, the specificity of test can be found from the number of times it produces the only positive result (which is presumably a false positive if all other test are negative).  I'm sure I can ask someone here at MIT to produce a full statistical analysis of how this would work, but I guess that a simple approach will be sufficient to figure out which tests are effective and which are not.
 
 ### Procedure
 
@@ -25,7 +25,9 @@ If I were making it up, for patients who walk in the ER I would:
   4. RT-PCR - this is the reference point, and a good cross-check for the previous set of tests.  If it is positive, you have a COVID case.
 
 For convalescent patients:
-  1. I think the serologic tests will remain positive after a patient ceases to be infectious, so you only have the PCR tests.  Do whichever is fastest and look for 2 negative results on consecutive days.
+  1. I think the serologic tests would need to look only for IgM antibodies, as IgG antibodies will be present for months. 
+ Even so, patients may remain IgM positive after they cease to be infectious.
+  2. The PCR tests measure viral load directly, so do whichever is fastest and look for negative results on at least 2 consecutive days.
 
 In any case, record all data in such a way that it can be used in statistical analysis studies.  I'm sure there are ethical and privacy complications here.  The data could be limited to a list of dated test results for each patient (presumably identified by a serial number).  There are a ton of great analysis techniques out there that could combine test results given some data to train on.
 
@@ -58,7 +60,7 @@ These tests can be fairly sensitive, but may not be very specific.
 
 ## Serologic
 
-These tests can be highly sensitive and quite specific, but they depend on a developed immune response.  The only noted false positives due to the presence of other hCoV viruses is from SARS-CoV (the original, 2002).  ELISA titers and GICA strips give similar results when testing for IgM and IgG antibodies.
+These tests can be highly sensitive and quite specific, but they depend on a developed immune response.  The only noted false positives due to the presence of other HCoV viruses is from SARS-CoV (the original, 2002).  ELISA titers and GICA strips give similar results when testing for IgM and IgG antibodies.
 
 [Evaluation of recombinant nucleocapsid and spike proteins for
 2 serological diagnosis of novel coronavirus disease 2019 (COVID-19)](https://www.medrxiv.org/content/10.1101/2020.03.17.20036954v1): Two recombinant proteins with the highest ELISA titers were chosen to develop a sandwich-format GICA strip to detect total 5 antibodies (IgM and IgG) against HCoV-19. The performance of the GICA strip, 6 which was evaluated with 814 clinical samples, showed a high detection sensitivity

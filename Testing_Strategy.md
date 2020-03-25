@@ -41,10 +41,9 @@ These tests can be fairly sensitive, but may not be very specific.
 
 ## Serologic
 
-These tests can be highly sensitive and quite specific, but they depend on a developed immune response.  The only noted false positives due to the presence of other hCoV viruses is from SARS-CoV (the original).  ELISA titers and GICA strips give similar results when testing for IgM and IgG antibodies.
+These tests can be highly sensitive and quite specific, but they depend on a developed immune response.  The only noted false positives due to the presence of other hCoV viruses is from SARS-CoV (the original, 2002).  ELISA titers and GICA strips give similar results when testing for IgM and IgG antibodies.
 
-[Profiling Early Humoral Response to Diagnose Novel Coronavirus Disease (COVID-19) (March 21)](https://academic.oup.com/cid/advance-article/doi/10.1093/cid/ciaa310/5810754): This characterization of adaptive immune response shows relatively slow onset IgA and IgM detectable on day 5(IQR 3-6) after symptom onset. IgG detected on day 14(IQR 10-18).   Authors say "To further evaluate the performance of anti-SARS-CoV2 IgM in COVID-19 diagnosis, we analyzed the data from the 26 confirmed cases who had two serial plasma samples together with paired throat swabs within a four-day interval. Among them, seven patients showed PCR negative when testing the first swab, but six patients showed IgM
-positive. All the seven patients showed PCR positive for the second swab. These results suggest that IgM ELISA assay can increase the positive detection rate when combined with the PCR method and can be used for the early diagnosis of COVID-19 infections."
+[A serological assay to detect SARS-CoV-2 seroconversion in humans](https://www.medrxiv.org/content/10.1101/2020.03.17.20037713v1): 
 
 [Evaluation of recombinant nucleocapsid and spike proteins for
 2 serological diagnosis of novel coronavirus disease 2019 (COVID-19)](https://www.medrxiv.org/content/10.1101/2020.03.17.20036954v1): Two recombinant proteins with the highest ELISA titers were chosen to develop a sandwich-format GICA strip to detect total 5 antibodies (IgM and IgG) against HCoV-19. The performance of the GICA strip, 6 which was evaluated with 814 clinical samples, showed a high detection sensitivity
@@ -52,12 +51,17 @@ positive. All the seven patients showed PCR positive for the second swab. These 
 
 [Clinical Study on the 2019 Novel Coronavirus (2019-nCoV) IgG/IgM Antibody Test Kit (Colloidal Gold Method)](): Sensitivity: 91.54%; Specificity: 97.02%
 
-[Evaluation of Enzyme-Linked Immunoassay and Colloidal Gold- Immunochromatographic Assay Kit for Detection of Novel Coronavirus (SARS-Cov-2) Causing an Outbreak of Pneumonia (COVID-19)](https://www.medrxiv.org/content/10.1101/2020.02.27.20028787v1):  The sensitivity of the combined ELISA IgM and ELISA IgG detection
-was 55/63 ( 87.3%), The sensitivity of the combined GICA IgM and GICA IgG
+[Evaluation of Enzyme-Linked Immunoassay and Colloidal Gold- Immunochromatographic Assay Kit for Detection of Novel Coronavirus (SARS-Cov-2) Causing an Outbreak of Pneumonia (COVID-19)](https://www.medrxiv.org/content/10.1101/2020.02.27.20028787v1):  The sensitivity of the combined ELISA IgM and ELISA IgG detection was 55/63 ( 87.3%), The sensitivity of the combined GICA IgM and GICA IgG
 detection was 75/91 ( 82.4%), Both methods are negative for healthy controls,
 specificity of 100% .There is no significant difference between the sensitivity of
 between ELISA and GICA (IgM+ IgG). 
 
+[Profiling Early Humoral Response to Diagnose Novel Coronavirus Disease (COVID-19) (March 21)](https://academic.oup.com/cid/advance-article/doi/10.1093/cid/ciaa310/5810754): This characterization of adaptive immune response shows relatively slow onset IgA and IgM detectable on day 5(IQR 3-6) after symptom onset. IgG detected on day 14(IQR 10-18).   Authors say "To further evaluate the performance of anti-SARS-CoV2 IgM in COVID-19 diagnosis, we analyzed the data from the 26 confirmed cases who had two serial plasma samples together with paired throat swabs within a four-day interval. Among them, seven patients showed PCR negative when testing the first swab, but six patients showed IgM
+positive. All the seven patients showed PCR positive for the second swab. These results suggest that IgM ELISA assay can increase the positive detection rate when combined with the PCR method and can be used for the early diagnosis of COVID-19 infections."
+
+Some news coverage with references:
+  * [New blood tests for antibodies could show true scale of coronavirus pandemic](https://www.sciencemag.org/news/2020/03/new-blood-tests-antibodies-could-show-true-scale-coronavirus-pandemic)
+  * [Why a Tiny Colorado County Can Offer COVID-19 Tests to Every Resident](https://www.theatlantic.com/science/archive/2020/03/coronavirus-tests-everyone-tiny-colorado-county/608590/)
 ## Sensitivity, Specificity, Positive Predictive Value, ...
 
 [A word about statistics](https://www.statisticshowto.datasciencecentral.com/sensitivity-vs-specificity-statistics/)

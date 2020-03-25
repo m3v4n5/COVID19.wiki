@@ -1,3 +1,9 @@
+## High-Yield Reviews
+
+[Harvard COVID Curriculum](https://docs.google.com/document/d/13JfRRw1GEIKz4JCde8WcQBCHnu-7nn11P_z0dHov1eA/preview#heading=h.zh4l5ge479fg): relevant sections on [diagnostic tests](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.8fr2hneuf6x9), and [testing capacity and eligibility](https://docs.google.com/document/d/1H8CifsQN01rCvN7JkeuX0YmxCC7BKxsF9JpC-j9HV0o/edit#heading=h.kjp0vcjf1bk1)
+
+[Comparing RT-PCR and Chest CT for Diagnosing COVID-19](https://www.mdmag.com/medical-news/comparing-rt-pcr-and-chest-ct-for-diagnosing-covid19): high-yield comparison of PCR and CT tests.
+
 ## Strategy
 
 ### Objectives
@@ -23,6 +29,9 @@ If I were making it up, for patients who walk in the ER I would:
   3. If you haven't already, get NP swabs now.
   3. Blood Test and ddPCR - this pair should be pretty definitive.  If these are both negative, you are probably not dealing with COVID.  If either is positive, you are dealing with COVID.
   4. RT-PCR - this is the reference point, and a good cross-check for the previous set of tests.  If it is positive, you have a COVID case.
+  5. For positive patients, follow published guidelines
+    * [MGH](https://drive.google.com/file/d/1tXWtBLJJm1Y51q14XhRm5WgV5-WEcW63/view)
+    * [Harvard](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.qv3y5gp6g2yy)
 
 For convalescent patients:
   1. I think the serologic tests would need to look only for IgM antibodies, as IgG antibodies will be present for months. 
@@ -32,16 +41,7 @@ For convalescent patients:
 In any case, record all data in such a way that it can be used in statistical analysis studies.  I'm sure there are ethical and privacy complications here.  The data could be limited to a list of dated test results for each patient (presumably identified by a serial number).  There are a ton of great analysis techniques out there that could combine test results given some data to train on.
 
 ### Testing Resources
- [SARS-COV-2 Diagnostic Pipeline](https://www.finddx.org/covid-19/pipeline/): a vast collection of available tests
-
-## Reviews and News
-
-[Comparing RT-PCR and Chest CT for Diagnosing COVID-19](https://www.mdmag.com/medical-news/comparing-rt-pcr-and-chest-ct-for-diagnosing-covid19): high-yield comparison of PCR and CT tests.
-
-
-[Harvard COVID Curriculum](https://docs.google.com/document/d/13JfRRw1GEIKz4JCde8WcQBCHnu-7nn11P_z0dHov1eA/preview#heading=h.zh4l5ge479fg): relevant sections on [diagnostic tests](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.8fr2hneuf6x9), and [testing capacity and eligibility](https://docs.google.com/document/d/1H8CifsQN01rCvN7JkeuX0YmxCC7BKxsF9JpC-j9HV0o/edit#heading=h.kjp0vcjf1bk1)
-
-[In one Italian town, we showed mass testing could eradicate the coronavirus](https://www.theguardian.com/commentisfree/2020/mar/20/eradicated-coronavirus-mass-testing-covid-19-italy-vo): they tested everyone in the town of Vo and found that asymptomatic or quasi-symptomatic subjects represent about 70% of all infected people
+[SARS-COV-2 Diagnostic Pipeline](https://www.finddx.org/covid-19/pipeline/): a vast collection of available tests
 
 ## PCR
 
@@ -53,6 +53,10 @@ These tests are highly specific, but may lack sensitivity.  Using the standard R
 
 Multiple-sample [testing in Italy](https://www.google.com/url?q=https://www.ilgazzettino.it/nordest/primopiano/coronavirus_tampone_come_si_fa_fa_male-5129854.html&sa=D&source=hangouts&ust=1585191403021000&usg=AFQjCNGSBj_MXMNdBK6hKVH3GQtd4ANdUQ): highly selective, fairly sensitive, and quick (4-6 hours) at least in Italy (more info [here](https://www.ilsole24ore.com/art/quanti-se-ne-fanno-quanto-costano-chi-paga-tutto-quel-che-c-e-sapere-test-tampone-ADYu6fD) in Italian)
 ![test sequence](https://www.ilgazzettino.it/uploads/ckfile/202003/coronavirus-come-si-fa-tampone_24083934.jpg)
+
+News:
+  * [In one Italian town, we showed mass testing could eradicate the coronavirus](https://www.theguardian.com/commentisfree/2020/mar/20/eradicated-coronavirus-mass-testing-covid-19-italy-vo): they tested everyone in the town of Vo and found that asymptomatic or quasi-symptomatic subjects represent about 70% of all infected people
+
 
 ## CT Scan
 

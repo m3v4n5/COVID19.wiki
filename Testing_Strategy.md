@@ -76,13 +76,14 @@ Some news coverage with references:
 This is going to be naive, so forgive me, but I hope it coveys some sort of message about the statistics of these tests. 
 
 If I were making it up, for patients who walk in the ER I would:
-  1. Screen - an experienced physician can do this quickly and accurately (say 80% sensitive and 50% specific, depending on who they expect to walk through the door).  You can make the output be positive, marginal, negative.  If positive or marginal, go to next step.
-  2. Collect samples for serologic and PCR tests.  For PCR, sample from multiple sites for each test (e.g., NP and OP).  If this is impractical, just get multiple OP swabs and move on to CT Scan.
-  2. CT Scan - hopefully this is fast, and you will need it anyway.  If CT is negative and screen was marginal, consider sending the patient home to await other test results.
-  3. If you haven't already, get NP swabs now.
-  3. Blood Test and ddPCR - this pair should be pretty definitive.  If these are both negative, you are probably not dealing with COVID.  If either is positive, you are dealing with COVID.
-  4. RT-PCR - this is the reference point, and a good cross-check for the previous set of tests.  If it is positive, you have a COVID case.
-  5. For positive patients, follow published guidelines
+ ![Admit Path](https://github.com/m3v4n5/COVID19/blob/master/COVID_admit.png)
+
+Some terms in the above graphic:
+  * Screen - an experienced physician can do this quickly and accurately (say 80% sensitive and 50% specific, depending on who they expect to walk through the door).  The output is assumed to be positive, inconclusive, or negative.
+  * Quick tests - these are serologic and PCR tests.  For PCR, sample from multiple sites for each test (e.g., NP and OP).  If this is impractical, just get multiple OP swabs.  The PCR and immunological test are very specific, so **any one positive result** is sufficient to make this a presumed COVID case.
+[Other blood work](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.azfz4hj6yd1g) may provide less specific clues.  A positive result here with all negative PCR and immunological results should be considered inconclusive.  If all results are negative, move to non-COVID treatment. 
+  * CT Scan - this is relatively expensive and low-throughput.  As such, [it is **not recommended** as a first-line test](https://www.acr.org/Advocacy-and-Economics/ACR-Position-Statements/Recommendations-for-Chest-Radiography-and-CT-for-Suspected-COVID19-Infection).  However, if other tests are inconclusive, a chest CT (and other more expensive/slower tests) may be warranted.
+  * For positive patients, follow published guidelines
      * [MGH](https://drive.google.com/file/d/1tXWtBLJJm1Y51q14XhRm5WgV5-WEcW63/view)
      * [Harvard](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.qv3y5gp6g2yy)
 

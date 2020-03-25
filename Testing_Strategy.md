@@ -53,7 +53,7 @@ Multiple-sample [testing in Italy](https://www.google.com/url?q=https://www.ilga
 
 ## CT Scan
 
-These tests can be fairly sensitive, but may not be very specific.
+These tests can be fairly sensitive, but may not be very specific.  The trade-off between these sensitivity and specificity depends on the experience and expectations of the person examining the images.  For example, if you expect everyone to have COVID, as they did in Wuhan, you may get >90% sensitivity, but only 25% specificity, by essentially assuming that anyone with any unusual findings is COVID positive.
 
 [Clinical Characteristics of Coronavirus Disease 2019 in China](https://www.nejm.org/doi/full/10.1056/NEJMoa2002032): In the study, 86% (n = 840) of patients had CT findings suggesting infection. Positive CT findings included ground-glass opacity, local patchy shadowing, bilateral patchy shadowing, or interstitial abnormalities. Additionally, no radiographic or CT abnormality was found in 17.9% (n = 157) of patients with non-severe disease and in 2.9% (n = 5) of patients with severe disease.
 

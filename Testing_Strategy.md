@@ -83,8 +83,8 @@ If I were making it up, for patients who walk in the ER I would:
   3. Blood Test and ddPCR - this pair should be pretty definitive.  If these are both negative, you are probably not dealing with COVID.  If either is positive, you are dealing with COVID.
   4. RT-PCR - this is the reference point, and a good cross-check for the previous set of tests.  If it is positive, you have a COVID case.
   5. For positive patients, follow published guidelines
-    * [MGH](https://drive.google.com/file/d/1tXWtBLJJm1Y51q14XhRm5WgV5-WEcW63/view)
-    * [Harvard](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.qv3y5gp6g2yy)
+     * [MGH](https://drive.google.com/file/d/1tXWtBLJJm1Y51q14XhRm5WgV5-WEcW63/view)
+     * [Harvard](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.qv3y5gp6g2yy)
 
 For convalescent patients:
   1. I think the serologic tests would need to look only for IgM antibodies, as IgG antibodies will be present for months. 

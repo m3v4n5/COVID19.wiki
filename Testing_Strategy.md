@@ -18,7 +18,7 @@
 
 [In one Italian town, we showed mass testing could eradicate the coronavirus](https://www.theguardian.com/commentisfree/2020/mar/20/eradicated-coronavirus-mass-testing-covid-19-italy-vo): asymptomatic or quasi-symptomatic subjects represent a good 70% of all virus-infected people
 
-## PCR
+## RT-PCR and/or qPCR
 
 [Detection of SARS-CoV-2 in Different Types of Clinical Specimens (March 11)](https://jamanetwork.com/journals/jama/fullarticle/2762997): Bronchoalveolar lavage fluid specimens showed the highest positive rates (14 of 15; 93%), followed by sputum (72 of 104; 72%), nasal swabs (5 of 8; 63%), fibrobronchoscope brush biopsy (6 of 13; 46%), pharyngeal swabs (126 of 398; 32%), feces (44 of 153; 29%), and blood (3 of 307; 1%). None of the 72 urine specimens tested positive.
 

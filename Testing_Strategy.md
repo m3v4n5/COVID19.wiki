@@ -16,7 +16,7 @@
 
 [Comparing RT-PCR and Chest CT for Diagnosing COVID-19](https://www.mdmag.com/medical-news/comparing-rt-pcr-and-chest-ct-for-diagnosing-covid19): high-yield comparison of PCR and CT tests.
 
-[In one Italian town, we showed mass testing could eradicate the coronavirus](https://www.theguardian.com/commentisfree/2020/mar/20/eradicated-coronavirus-mass-testing-covid-19-italy-vo): asymptomatic or quasi-symptomatic subjects represent a good 70% of all virus-infected people
+[In one Italian town, we showed mass testing could eradicate the coronavirus](https://www.theguardian.com/commentisfree/2020/mar/20/eradicated-coronavirus-mass-testing-covid-19-italy-vo): they tested everyone in the town of Vo and found that asymptomatic or quasi-symptomatic subjects represent about 70% of all infected people
 
 ## RT-PCR and/or qPCR
 

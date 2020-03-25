@@ -10,7 +10,7 @@
   * **Do we need different data?** If your tests are currently slow and insensitive (i.e., a single OP or NP PCR), then yes.  This gets to the objectives listed above.
   * **What would be the critical data?** This gets to the objectives listed above.
   * **Is there a role for rapid testing?** Yes.  See objectives.
-  * **What is the best way to validate new tests?**  To the degree possible, perform multiple tests on each patient at multiple times (and record all the results).  The PCR tests are very specific (few false positives), so PCR positive results will allow you to evaluate the sensitivity of the new test.  Since most of these tests are at least fairly sensitive, the specificity of test can be found the number of times it produces the only positive result (which is presumably a false positive if all other test are negative).  I'm sure I can ask someone here at MIT to produce a full statistical analysis of how this could work.
+  * **What is the best way to validate new tests?**  To the degree possible, perform multiple tests on each patient at multiple times (and record all the results).  The PCR tests are very specific (few false positives), so PCR positive results will allow you to evaluate the sensitivity of the new test.  Since most of these tests are at least fairly sensitive, the specificity of test can be found from the number of times it produces the only positive result (which is presumably a false positive if all other test are negative).  I'm sure I can ask someone here at MIT to produce a full statistical analysis of how this could work.
 
 ### Testing Resources
  [SARS-COV-2 Diagnostic Pipeline](https://www.finddx.org/covid-19/pipeline/): a vast collection of available tests

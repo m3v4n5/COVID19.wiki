@@ -12,6 +12,21 @@
   * **Is there a role for rapid testing?** Yes.  See objectives.
   * **What is the best way to validate new tests?**  To the degree possible, perform multiple tests on each patient at multiple times (and record all the results).  The PCR tests are very specific (few false positives), so PCR positive results will allow you to evaluate the sensitivity of the new test.  Since most of these tests are at least fairly sensitive, the specificity of test can be found from the number of times it produces the only positive result (which is presumably a false positive if all other test are negative).  I'm sure I can ask someone here at MIT to produce a full statistical analysis of how this could work.
 
+### Procedure
+
+This is going to be naive, so forgive me, but I hope it coveys some sort of message about the statistics of these tests. 
+
+If I were making it up, for patients who walk in the ER I would:
+  1. Screen - an experience physician can do this quickly and accurately.  You can make the output be positive, marginal, negative.  If positive or marginal, go to next step.
+  2. Collect samples for all following tests.
+  2. CT Scan - hopefully this is fast, and you will need it anyway.  If CT is negative and screen was marginal, consider sending the patient home to await other test results.
+  3. Blood Test and ddPCR - this pair should be pretty definitive.  If these are both negative, you are probably not dealing with COVID.  If either is positive, you are dealing with COVID.
+  4. RT-PCR - this is the reference point, and a good cross-check for the previous set of tests.  If it is positive, you have a COVID case.
+
+For convalescent patients:
+  1. I think the serologic tests will remain positive after a patient ceases to be infectious, so you only have the PCR tests.  Do whichever is fastest and look for 2 negative results on consecutive days.
+
+
 ### Testing Resources
  [SARS-COV-2 Diagnostic Pipeline](https://www.finddx.org/covid-19/pipeline/): a vast collection of available tests
 

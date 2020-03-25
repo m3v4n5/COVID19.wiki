@@ -4,6 +4,8 @@
 
 [Comparing RT-PCR and Chest CT for Diagnosing COVID-19](https://www.mdmag.com/medical-news/comparing-rt-pcr-and-chest-ct-for-diagnosing-covid19): comparison of PCR and CT tests.
 
+[Potential Rapid Diagnostics, Vaccine and Therapeutics for 2019 Novel Coronavirus (2019-nCoV): A Systematic Review](https://www.mdpi.com/2077-0383/9/3/623): a lot of info and references.
+
 ### Testing Resources
 [SARS-COV-2 Diagnostic Pipeline](https://www.finddx.org/covid-19/pipeline/): a vast collection of available tests
 
@@ -39,7 +41,7 @@ These tests can be fairly sensitive, but may not be very specific.  The trade-of
 
 ## Serologic
 
-These tests can be highly sensitive and quite specific, but they depend on a developed immune response.  The only noted false positives due to the presence of other HCoV viruses is from SARS-CoV (the original, 2002).  ELISA titers and GICA strips give similar results when testing for IgM and IgG antibodies.
+These tests can be highly sensitive and quite specific, but they depend on a developed immune response.  The only noted false positives due to the presence of other HCoV viruses (cross-reactivity) is from SARS-CoV (the original, 2002).  ELISA titers and GICA strips give similar results when testing for IgM and IgG antibodies.
 
 [Less specific blood work](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.azfz4hj6yd1g) may also be useful in providing fast, low-cost testing.
 

@@ -41,5 +41,5 @@ positive. All the seven patients showed PCR positive for the second swab. These 
 
 [A word about statistics](https://www.statisticshowto.datasciencecentral.com/sensitivity-vs-specificity-statistics/)
 
-New multiple-sample testing in Italy:
-![](https://www.ilgazzettino.it/uploads/ckfile/202003/coronavirus-come-si-fa-tampone_24083934.jpg)
+Multiple-sample [testing in Italy](https://www.google.com/url?q=https://www.ilgazzettino.it/nordest/primopiano/coronavirus_tampone_come_si_fa_fa_male-5129854.html&sa=D&source=hangouts&ust=1585191403021000&usg=AFQjCNGSBj_MXMNdBK6hKVH3GQtd4ANdUQ):
+![test sequence](https://www.ilgazzettino.it/uploads/ckfile/202003/coronavirus-come-si-fa-tampone_24083934.jpg)

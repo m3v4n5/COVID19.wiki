@@ -1,10 +1,18 @@
+## Reviews
+
+[Comparing RT-PCR and Chest CT for Diagnosing COVID-19](https://www.mdmag.com/medical-news/comparing-rt-pcr-and-chest-ct-for-diagnosing-covid19): 
+
 ## PCR
 
 [Detection of SARS-CoV-2 in Different Types of Clinical Specimens (March 11)](https://jamanetwork.com/journals/jama/fullarticle/2762997): Bronchoalveolar lavage fluid specimens showed the highest positive rates (14 of 15; 93%), followed by sputum (72 of 104; 72%), nasal swabs (5 of 8; 63%), fibrobronchoscope brush biopsy (6 of 13; 46%), pharyngeal swabs (126 of 398; 32%), feces (44 of 153; 29%), and blood (3 of 307; 1%). None of the 72 urine specimens tested positive.
 
+## CT Scan
 
+[Clinical Characteristics of Coronavirus Disease 2019 in China](https://www.nejm.org/doi/full/10.1056/NEJMoa2002032): In the study, 86% (n = 840) of patients had CT findings suggesting infection. Positive CT findings included ground-glass opacity, local patchy shadowing, bilateral patchy shadowing, or interstitial abnormalities. Additionally, no radiographic or CT abnormality was found in 17.9% (n = 157) of patients with non-severe disease and in 2.9% (n = 5) of patients with severe disease.
 
-## Serologic: 
+[Correlation of Chest CT and RT-PCR Testing in Coronavirus Disease 2019 (COVID-19) in China: A Report of 1014 Cases](https://pubs.rsna.org/doi/10.1148/radiol.2020200642):  Using RT-PCR results as reference standard, the sensitivity, specificity, and accuracy of chest CT in diagnosing COVID-19 were 97% (n = 580), 25% (n = 105), and 68% (n = 685), respectively. The positive predictive value was 65% (n = 580) and the negative predictive value was 83% (n = 105). Initial RT-PCR pharyngeal swab sensitivity ranged from 66%-80% depending on assumptions made about patients with conflicting diagnostic data.
+
+## Serologic
 
 These tests can be highly selective (low false negative rate), but 
 [Profiling Early Humoral Response to Diagnose Novel Coronavirus Disease (COVID-19) (March 21)](https://academic.oup.com/cid/advance-article/doi/10.1093/cid/ciaa310/5810754): This characterization of adaptive immune response shows relatively slow onset IgA and IgM detectable on day 5(IQR 3-6) after symptom onset. IgG detected on day 14(IQR 10-18).   Authors say "To further evaluate the performance of anti-SARS-CoV2 IgM in COVID-19 diagnosis, we analyzed the data from the 26 CCs who had two serial plasma samples together with paired throat swabs within a four-day interval. Among them,

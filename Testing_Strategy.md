@@ -18,8 +18,9 @@ This is going to be naive, so forgive me, but I hope it coveys some sort of mess
 
 If I were making it up, for patients who walk in the ER I would:
   1. Screen - an experience physician can do this quickly and accurately.  You can make the output be positive, marginal, negative.  If positive or marginal, go to next step.
-  2. Collect samples for all following tests.
+  2. Collect samples for serologic and PCR tests.  For PCR, sample from multiple sites for each test (e.g., NP and OP).  If this is impractical, just get multiple OP swabs and move on to CT Scan.
   2. CT Scan - hopefully this is fast, and you will need it anyway.  If CT is negative and screen was marginal, consider sending the patient home to await other test results.
+  3. If you haven't already, get NP swabs now.
   3. Blood Test and ddPCR - this pair should be pretty definitive.  If these are both negative, you are probably not dealing with COVID.  If either is positive, you are dealing with COVID.
   4. RT-PCR - this is the reference point, and a good cross-check for the previous set of tests.  If it is positive, you have a COVID case.
 

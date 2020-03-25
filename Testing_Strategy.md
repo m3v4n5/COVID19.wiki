@@ -29,11 +29,12 @@ Multiple-sample [testing in Italy](https://www.google.com/url?q=https://www.ilga
 
 ## CT Scan
 
-These tests can be fairly sensitive (~90%), but they depend on a developed immune response and may not be very specific (~70%).
+These tests can be fairly sensitive, but may not be very specific.
 
 [Clinical Characteristics of Coronavirus Disease 2019 in China](https://www.nejm.org/doi/full/10.1056/NEJMoa2002032): In the study, 86% (n = 840) of patients had CT findings suggesting infection. Positive CT findings included ground-glass opacity, local patchy shadowing, bilateral patchy shadowing, or interstitial abnormalities. Additionally, no radiographic or CT abnormality was found in 17.9% (n = 157) of patients with non-severe disease and in 2.9% (n = 5) of patients with severe disease.
 
 [Correlation of Chest CT and RT-PCR Testing in Coronavirus Disease 2019 (COVID-19) in China: A Report of 1014 Cases](https://pubs.rsna.org/doi/10.1148/radiol.2020200642):  Using RT-PCR results as reference standard, the sensitivity, specificity, and accuracy of chest CT in diagnosing COVID-19 were 97% (n = 580), 25% (n = 105), and 68% (n = 685), respectively. The positive predictive value was 65% (n = 580) and the negative predictive value was 83% (n = 105). Initial RT-PCR pharyngeal swab sensitivity ranged from 66%-80% depending on assumptions made about patients with conflicting diagnostic data.
+![](https://pubs.rsna.org/na101/home/literatum/publisher/rsna/journals/content/radiology/0/radiology.ahead-of-print/radiol.2020200642/20200225/images/large/radiol.2020200642.fig2.jpeg)
 
 ## Serologic
 

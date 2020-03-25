@@ -4,42 +4,6 @@
 
 [Comparing RT-PCR and Chest CT for Diagnosing COVID-19](https://www.mdmag.com/medical-news/comparing-rt-pcr-and-chest-ct-for-diagnosing-covid19): high-yield comparison of PCR and CT tests.
 
-## Strategy
-
-### Objectives
-  1. **clear people so they can go home (or return to the front line)**:  for this you want a low false negative rate (high sensitivity) and a quick turn around
-  2. **test people when they walk in the ER door**: same as above, you want a low false negative rate (high sensitivity) and a quick turn around
-  3. **definitive diagnostic**: this is to make sure that you are really dealing with COVID, so high selectivity is required.  Turn around time is probably not so critical.  Faster is always better, but you might have a few days.
-
-### Questions
-  * **How can we best use the available data?** If this is about the epidemiological characterization, I think the answer is simple: lock down now, ask questions later.
-  * **Do we need different data?** If your tests are currently slow and insensitive (i.e., a single OP or NP PCR), then yes.  This gets to the objectives listed above.
-  * **What would be the critical data?** This gets to the objectives listed above.
-  * **Is there a role for rapid testing?** Yes.  See objectives.
-  * **What is the best way to validate new tests?**  To the degree possible, perform multiple tests on each patient at multiple times (and record all the results).  The PCR tests are very specific (few false positives), so PCR positive results will allow you to evaluate the sensitivity of the new test.  Since most of these tests are at least fairly sensitive, the specificity of test can be found from the number of times it produces the only positive result (which is presumably a false positive if all other test are negative).  I'm sure I can ask someone here at MIT to produce a full statistical analysis of how this would work, but I guess that a simple approach will be sufficient to figure out which tests are effective and which are not.
-
-### Procedure
-
-This is going to be naive, so forgive me, but I hope it coveys some sort of message about the statistics of these tests. 
-
-If I were making it up, for patients who walk in the ER I would:
-  1. Screen - an experienced physician can do this quickly and accurately (say 80% sensitive and 50% specific, depending on who they expect to walk through the door).  You can make the output be positive, marginal, negative.  If positive or marginal, go to next step.
-  2. Collect samples for serologic and PCR tests.  For PCR, sample from multiple sites for each test (e.g., NP and OP).  If this is impractical, just get multiple OP swabs and move on to CT Scan.
-  2. CT Scan - hopefully this is fast, and you will need it anyway.  If CT is negative and screen was marginal, consider sending the patient home to await other test results.
-  3. If you haven't already, get NP swabs now.
-  3. Blood Test and ddPCR - this pair should be pretty definitive.  If these are both negative, you are probably not dealing with COVID.  If either is positive, you are dealing with COVID.
-  4. RT-PCR - this is the reference point, and a good cross-check for the previous set of tests.  If it is positive, you have a COVID case.
-  5. For positive patients, follow published guidelines
-    * [MGH](https://drive.google.com/file/d/1tXWtBLJJm1Y51q14XhRm5WgV5-WEcW63/view)
-    * [Harvard](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.qv3y5gp6g2yy)
-
-For convalescent patients:
-  1. I think the serologic tests would need to look only for IgM antibodies, as IgG antibodies will be present for months. 
- Even so, patients may remain IgM positive after they cease to be infectious.
-  2. The PCR tests measure viral load directly, so do whichever is fastest and look for negative results on at least 2 consecutive days.
-
-In any case, record all data in such a way that it can be used in statistical analysis studies.  I'm sure there are ethical and privacy complications here.  The data could be limited to a list of dated test results for each patient (presumably identified by a serial number).  There are a ton of great analysis techniques out there that could combine test results given some data to train on.
-
 ### Testing Resources
 [SARS-COV-2 Diagnostic Pipeline](https://www.finddx.org/covid-19/pipeline/): a vast collection of available tests
 
@@ -92,6 +56,44 @@ positive. All the seven patients showed PCR positive for the second swab. These 
 Some news coverage with references:
   * [New blood tests for antibodies could show true scale of coronavirus pandemic](https://www.sciencemag.org/news/2020/03/new-blood-tests-antibodies-could-show-true-scale-coronavirus-pandemic)
   * [Why a Tiny Colorado County Can Offer COVID-19 Tests to Every Resident](https://www.theatlantic.com/science/archive/2020/03/coronavirus-tests-everyone-tiny-colorado-county/608590/)
+
+## Strategy
+
+### Objectives
+  1. **clear people so they can go home (or return to the front line)**:  for this you want a low false negative rate (high sensitivity) and a quick turn around
+  2. **test people when they walk in the ER door**: same as above, you want a low false negative rate (high sensitivity) and a quick turn around
+  3. **definitive diagnostic**: this is to make sure that you are really dealing with COVID, so high selectivity is required.  Turn around time is probably not so critical.  Faster is always better, but you might have a few days.
+
+### Questions
+  * **How can we best use the available data?** If this is about the epidemiological characterization, I think the answer is simple: lock down now, ask questions later.
+  * **Do we need different data?** If your tests are currently slow and insensitive (i.e., a single OP or NP PCR), then yes.  This gets to the objectives listed above.
+  * **What would be the critical data?** This gets to the objectives listed above.
+  * **Is there a role for rapid testing?** Yes.  See objectives.
+  * **What is the best way to validate new tests?**  To the degree possible, perform multiple tests on each patient at multiple times (and record all the results).  The PCR tests are very specific (few false positives), so PCR positive results will allow you to evaluate the sensitivity of the new test.  Since most of these tests are at least fairly sensitive, the specificity of test can be found from the number of times it produces the only positive result (which is presumably a false positive if all other test are negative).  I'm sure I can ask someone here at MIT to produce a full statistical analysis of how this would work, but I guess that a simple approach will be sufficient to figure out which tests are effective and which are not.
+
+### Procedure
+
+This is going to be naive, so forgive me, but I hope it coveys some sort of message about the statistics of these tests. 
+
+If I were making it up, for patients who walk in the ER I would:
+  1. Screen - an experienced physician can do this quickly and accurately (say 80% sensitive and 50% specific, depending on who they expect to walk through the door).  You can make the output be positive, marginal, negative.  If positive or marginal, go to next step.
+  2. Collect samples for serologic and PCR tests.  For PCR, sample from multiple sites for each test (e.g., NP and OP).  If this is impractical, just get multiple OP swabs and move on to CT Scan.
+  2. CT Scan - hopefully this is fast, and you will need it anyway.  If CT is negative and screen was marginal, consider sending the patient home to await other test results.
+  3. If you haven't already, get NP swabs now.
+  3. Blood Test and ddPCR - this pair should be pretty definitive.  If these are both negative, you are probably not dealing with COVID.  If either is positive, you are dealing with COVID.
+  4. RT-PCR - this is the reference point, and a good cross-check for the previous set of tests.  If it is positive, you have a COVID case.
+  5. For positive patients, follow published guidelines
+    * [MGH](https://drive.google.com/file/d/1tXWtBLJJm1Y51q14XhRm5WgV5-WEcW63/view)
+    * [Harvard](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.qv3y5gp6g2yy)
+
+For convalescent patients:
+  1. I think the serologic tests would need to look only for IgM antibodies, as IgG antibodies will be present for months. 
+ Even so, patients may remain IgM positive after they cease to be infectious.
+  2. The PCR tests measure viral load directly, so do whichever is fastest and look for negative results on at least 2 consecutive days.
+
+In any case, record all data in such a way that it can be used in statistical analysis studies.  I'm sure there are ethical and privacy complications here.  The data could be limited to a list of dated test results for each patient (presumably identified by a serial number).  There are a ton of great analysis techniques out there that could combine test results given some data to train on.
+
+
 ## Sensitivity, Specificity, Positive Predictive Value, ...
 
 [A word about statistics](https://www.statisticshowto.datasciencecentral.com/sensitivity-vs-specificity-statistics/)

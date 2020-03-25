@@ -11,9 +11,11 @@
   * **Is there a role for rapid testing?** Yes.  See objectives.
   * **What is the best way to validate new tests?**  To the degree possible, perform multiple tests on each patient at multiple times.  The PCR tests are very specific (few false positives), so PCR positive results this will allow you to evaluate the sensitivity of the new test.  The specificity of test can be found by applying them patients known to be negative (i.e., the minority report).
 
-## Reviews
+## Reviews and News
 
 [Comparing RT-PCR and Chest CT for Diagnosing COVID-19](https://www.mdmag.com/medical-news/comparing-rt-pcr-and-chest-ct-for-diagnosing-covid19): high-yield comparison of PCR and CT tests.
+
+[In one Italian town, we showed mass testing could eradicate the coronavirus](https://www.theguardian.com/commentisfree/2020/mar/20/eradicated-coronavirus-mass-testing-covid-19-italy-vo): asymptomatic or quasi-symptomatic subjects represent a good 70% of all virus-infected people
 
 ## PCR
 

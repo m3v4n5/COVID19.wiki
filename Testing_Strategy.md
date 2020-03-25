@@ -22,6 +22,9 @@
 
 [Detection of SARS-CoV-2 in Different Types of Clinical Specimens (March 11)](https://jamanetwork.com/journals/jama/fullarticle/2762997): Bronchoalveolar lavage fluid specimens showed the highest positive rates (14 of 15; 93%), followed by sputum (72 of 104; 72%), nasal swabs (5 of 8; 63%), fibrobronchoscope brush biopsy (6 of 13; 46%), pharyngeal swabs (126 of 398; 32%), feces (44 of 153; 29%), and blood (3 of 307; 1%). None of the 72 urine specimens tested positive.
 
+Multiple-sample [testing in Italy](https://www.google.com/url?q=https://www.ilgazzettino.it/nordest/primopiano/coronavirus_tampone_come_si_fa_fa_male-5129854.html&sa=D&source=hangouts&ust=1585191403021000&usg=AFQjCNGSBj_MXMNdBK6hKVH3GQtd4ANdUQ): highly selective, fairly sensitive (~80%), and potentially quick (4-6 hours)
+![test sequence](https://www.ilgazzettino.it/uploads/ckfile/202003/coronavirus-come-si-fa-tampone_24083934.jpg)
+
 ## CT Scan
 
 These tests can be fairly sensitive (~90%), but they depend on a developed immune response and may not be very specific (~70%).
@@ -40,6 +43,3 @@ positive. All the seven patients showed PCR positive for the second swab. These 
 ## Sensitivity, Specificity, Positive Predictive Value, ...
 
 [A word about statistics](https://www.statisticshowto.datasciencecentral.com/sensitivity-vs-specificity-statistics/)
-
-Multiple-sample [testing in Italy](https://www.google.com/url?q=https://www.ilgazzettino.it/nordest/primopiano/coronavirus_tampone_come_si_fa_fa_male-5129854.html&sa=D&source=hangouts&ust=1585191403021000&usg=AFQjCNGSBj_MXMNdBK6hKVH3GQtd4ANdUQ):
-![test sequence](https://www.ilgazzettino.it/uploads/ckfile/202003/coronavirus-come-si-fa-tampone_24083934.jpg)

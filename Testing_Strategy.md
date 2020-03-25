@@ -89,6 +89,11 @@ Some terms in the above graphic:
      * [MGH](https://drive.google.com/file/d/1tXWtBLJJm1Y51q14XhRm5WgV5-WEcW63/view)
      * [Harvard](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.qv3y5gp6g2yy)
 
+For exposure to COVID:
+  1. Start with quick tests as in "Isolate, step 1" above.
+  2. Keep in mind that all of these test will come back negative for at least a few days after exposure.  Also note that infected individuals are likely not to be contagious for a few days after exposure.  At least for the PCR tests, these two time lines are similar since they are both driven by viral presence in respiratory fluids.  Daily testing of exposed HCWs for at least a week is probably required.
+
+
 For convalescent patients:
   1. I think the serologic tests would need to look only for IgM antibodies, as IgG antibodies will be present for months. 
  Even so, patients may remain IgM positive after they cease to be infectious.

@@ -1,6 +1,6 @@
 ## Reviews
 
-[Comparing RT-PCR and Chest CT for Diagnosing COVID-19](https://www.mdmag.com/medical-news/comparing-rt-pcr-and-chest-ct-for-diagnosing-covid19): 
+[Comparing RT-PCR and Chest CT for Diagnosing COVID-19](https://www.mdmag.com/medical-news/comparing-rt-pcr-and-chest-ct-for-diagnosing-covid19): high-yield comparison of PCR and CT tests.
 
 ## PCR
 

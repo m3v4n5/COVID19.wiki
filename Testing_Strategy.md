@@ -40,8 +40,17 @@ These tests can be highly sensitive, but they depend on a developed immune respo
 [Profiling Early Humoral Response to Diagnose Novel Coronavirus Disease (COVID-19) (March 21)](https://academic.oup.com/cid/advance-article/doi/10.1093/cid/ciaa310/5810754): This characterization of adaptive immune response shows relatively slow onset IgA and IgM detectable on day 5(IQR 3-6) after symptom onset. IgG detected on day 14(IQR 10-18).   Authors say "To further evaluate the performance of anti-SARS-CoV2 IgM in COVID-19 diagnosis, we analyzed the data from the 26 confirmed cases who had two serial plasma samples together with paired throat swabs within a four-day interval. Among them, seven patients showed PCR negative when testing the first swab, but six patients showed IgM
 positive. All the seven patients showed PCR positive for the second swab. These results suggest that IgM ELISA assay can increase the positive detection rate when combined with the PCR method and can be used for the early diagnosis of COVID-19 infections."
 
-[](https://www.medrxiv.org/content/10.1101/2020.03.17.20036954v1.full.pdf): Two recombinant proteins with the highest ELISA titers were chosen to develop a sandwich-format GICA strip to detect total 5 antibodies (IgM and IgG) against HCoV-19. The performance of the GICA strip, 6 which was evaluated with 814 clinical samples, showed a high detection sensitivity
+[Evaluation of recombinant nucleocapsid and spike proteins for
+2 serological diagnosis of novel coronavirus disease 2019 (COVID-19)](https://www.medrxiv.org/content/10.1101/2020.03.17.20036954v1): Two recombinant proteins with the highest ELISA titers were chosen to develop a sandwich-format GICA strip to detect total 5 antibodies (IgM and IgG) against HCoV-19. The performance of the GICA strip, 6 which was evaluated with 814 clinical samples, showed a high detection sensitivity
 7 (86.89%) and specificity (99.39%) with samples from COVID-19-infected patients. 
+
+[Clinical Study on the 2019 Novel Coronavirus (2019-nCoV) IgG/IgM Antibody Test Kit (Colloidal Gold Method)](): Sensitivity: 91.54%; Specificity: 97.02%
+
+[Evaluation of Enzyme-Linked Immunoassay and Colloidal Gold- Immunochromatographic Assay Kit for Detection of Novel Coronavirus (SARS-Cov-2) Causing an Outbreak of Pneumonia (COVID-19)](https://www.medrxiv.org/content/10.1101/2020.02.27.20028787v1):  The sensitivity of the combined ELISA IgM and ELISA IgG detection
+was 55/63 ( 87.3%), The sensitivity of the combined GICA IgM and GICA IgG
+detection was 75/91 ( 82.4%), Both methods are negative for healthy controls,
+specificity of 100% .There is no significant difference between the sensitivity of
+between ELISA and GICA (IgM+ IgG). 
 
 ## Sensitivity, Specificity, Positive Predictive Value, ...
 

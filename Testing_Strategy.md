@@ -1,9 +1,9 @@
 ## Strategy
 
 ### Objectives
-  1. clear people so they can go home (or return to the front line):  for this you want a low false negative rate (high sensitivity) and a quick turn around
-  2. test people when they walk in the ER door: same as above, you want a low false negative rate (high sensitivity) and a quick turn around
-  3. definitive diagnostic: this is to make sure that you are really dealing with COVID, so high selectivity is required.  Turn around time is probably not so critical.  Faster is always better, but you might have a few days.
+  1. **clear people so they can go home (or return to the front line)**:  for this you want a low false negative rate (high sensitivity) and a quick turn around
+  2. **test people when they walk in the ER door**: same as above, you want a low false negative rate (high sensitivity) and a quick turn around
+  3. **definitive diagnostic**: this is to make sure that you are really dealing with COVID, so high selectivity is required.  Turn around time is probably not so critical.  Faster is always better, but you might have a few days.
 
 ### Questions
   * **How can we best use the available data?** If this is about the epidemiological characterization, I think the answer is simple: lock down now, ask questions later.

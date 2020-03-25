@@ -8,16 +8,22 @@
 
 ## CT Scan
 
+These tests can be fairly sensitive (~90%), but they depend on a developed immune response and may not be very specific (~70%).
+
 [Clinical Characteristics of Coronavirus Disease 2019 in China](https://www.nejm.org/doi/full/10.1056/NEJMoa2002032): In the study, 86% (n = 840) of patients had CT findings suggesting infection. Positive CT findings included ground-glass opacity, local patchy shadowing, bilateral patchy shadowing, or interstitial abnormalities. Additionally, no radiographic or CT abnormality was found in 17.9% (n = 157) of patients with non-severe disease and in 2.9% (n = 5) of patients with severe disease.
 
 [Correlation of Chest CT and RT-PCR Testing in Coronavirus Disease 2019 (COVID-19) in China: A Report of 1014 Cases](https://pubs.rsna.org/doi/10.1148/radiol.2020200642):  Using RT-PCR results as reference standard, the sensitivity, specificity, and accuracy of chest CT in diagnosing COVID-19 were 97% (n = 580), 25% (n = 105), and 68% (n = 685), respectively. The positive predictive value was 65% (n = 580) and the negative predictive value was 83% (n = 105). Initial RT-PCR pharyngeal swab sensitivity ranged from 66%-80% depending on assumptions made about patients with conflicting diagnostic data.
 
 ## Serologic
 
-These tests can be highly selective (low false negative rate), but 
+These tests can be highly sensitive, but they depend on a developed immune response and may not be very selective.
+
 [Profiling Early Humoral Response to Diagnose Novel Coronavirus Disease (COVID-19) (March 21)](https://academic.oup.com/cid/advance-article/doi/10.1093/cid/ciaa310/5810754): This characterization of adaptive immune response shows relatively slow onset IgA and IgM detectable on day 5(IQR 3-6) after symptom onset. IgG detected on day 14(IQR 10-18).   Authors say "To further evaluate the performance of anti-SARS-CoV2 IgM in COVID-19 diagnosis, we analyzed the data from the 26 CCs who had two serial plasma samples together with paired throat swabs within a four-day interval. Among them,
 seven patients showed PCR negative when testing the first swab, but six patients showed IgM
 positive. All the seven patients showed PCR positive for the second swab. These results
 suggest that IgM ELISA assay can increase the positive detection rate when combined with
 the PCR method and can be used for the early diagnosis of COVID-19 infections."
 
+## Sensitivity, Specificity, Positive Predictive Value, ...
+
+[A word about statistics](https://www.statisticshowto.datasciencecentral.com/sensitivity-vs-specificity-statistics/)

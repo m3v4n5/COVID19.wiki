@@ -6,9 +6,9 @@
   3. definitive diagnostic: this is to make sure that you are really dealing with COVID, so high selectivity is required.  Turn around time is probably not so critical.  Faster is always better, but you might have a few days.
 
 ### Questions
-  * **How can we best use the available data?** If this is about the epidemiological characterization, I think the answer is simple: lock down now, ask questions later.  This is going to be a shit-fest.
-  * **Do we need different data?** If your tests are currently slow and insensitive (i.e., a single OP or NP PCR), then yes.  This gets to the objectives I listed above.
-  * **What would be the critical data?** This gets to the objectives I listed above.
+  * **How can we best use the available data?** If this is about the epidemiological characterization, I think the answer is simple: lock down now, ask questions later.
+  * **Do we need different data?** If your tests are currently slow and insensitive (i.e., a single OP or NP PCR), then yes.  This gets to the objectives listed above.
+  * **What would be the critical data?** This gets to the objectives listed above.
   * **Is there a role for rapid testing?** Yes.  See objectives.
   * **What is the best way to validate new tests?**  To the degree possible, perform multiple tests on each patient at multiple times.  The PCR tests are very specific (few false positives), so PCR positive results this will allow you to evaluate the sensitivity of the new test.  The specificity of test can be found by applying them patients known to be negative (i.e., the minority report).
 

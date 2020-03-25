@@ -22,7 +22,9 @@ News:
   * [In one Italian town, we showed mass testing could eradicate the coronavirus](https://www.theguardian.com/commentisfree/2020/mar/20/eradicated-coronavirus-mass-testing-covid-19-italy-vo): they tested everyone in the town of Vo and found that asymptomatic or quasi-symptomatic subjects represent about 70% of all infected people
 
 
-## CT Scan
+## Imaging
+
+### CT Scan
 
 These tests can be fairly sensitive, but may not be very specific.  The trade-off between these sensitivity and specificity depends on the experience and expectations of the person examining the images.  For example, if you expect everyone to have COVID, as they did in Wuhan, you may get >90% sensitivity, but only 25% specificity, by essentially assuming that anyone with any unusual findings is COVID positive.
 
@@ -30,6 +32,10 @@ These tests can be fairly sensitive, but may not be very specific.  The trade-of
 
 [Correlation of Chest CT and RT-PCR Testing in Coronavirus Disease 2019 (COVID-19) in China: A Report of 1014 Cases](https://pubs.rsna.org/doi/10.1148/radiol.2020200642):  Using RT-PCR results as reference standard, the sensitivity, specificity, and accuracy of chest CT in diagnosing COVID-19 were 97% (n = 580), 25% (n = 105), and 68% (n = 685), respectively. The positive predictive value was 65% (n = 580) and the negative predictive value was 83% (n = 105). Initial RT-PCR pharyngeal swab sensitivity ranged from 66%-80% depending on assumptions made about patients with conflicting diagnostic data.
 ![](https://pubs.rsna.org/na101/home/literatum/publisher/rsna/journals/content/radiology/0/radiology.ahead-of-print/radiol.2020200642/20200225/images/large/radiol.2020200642.fig2.jpeg)
+
+### Ultrasound
+
+[Point-of-Care Lung Ultrasound findings in novel coronavirus disease-19 pnemoniae: a case report and potential applications during COVID-19 outbreak](https://www.europeanreview.org/article/20549): A potentially less expensive approach to imaging for COVID19.
 
 ## Serologic
 

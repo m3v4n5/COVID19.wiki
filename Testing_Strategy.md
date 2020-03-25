@@ -35,6 +35,8 @@ These tests can be fairly sensitive, but may not be very specific.  The trade-of
 
 These tests can be highly sensitive and quite specific, but they depend on a developed immune response.  The only noted false positives due to the presence of other HCoV viruses is from SARS-CoV (the original, 2002).  ELISA titers and GICA strips give similar results when testing for IgM and IgG antibodies.
 
+[Less specific blood work](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.azfz4hj6yd1g) may also be useful in providing fast, low-cost testing.
+
 [Evaluation of recombinant nucleocapsid and spike proteins for
 2 serological diagnosis of novel coronavirus disease 2019 (COVID-19)](https://www.medrxiv.org/content/10.1101/2020.03.17.20036954v1): Two recombinant proteins with the highest ELISA titers were chosen to develop a sandwich-format GICA strip to detect total 5 antibodies (IgM and IgG) against HCoV-19. The performance of the GICA strip, 6 which was evaluated with 814 clinical samples, showed a high detection sensitivity
 7 (86.89%) and specificity (99.39%) with samples from COVID-19-infected patients. 

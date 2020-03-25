@@ -40,3 +40,6 @@ positive. All the seven patients showed PCR positive for the second swab. These 
 ## Sensitivity, Specificity, Positive Predictive Value, ...
 
 [A word about statistics](https://www.statisticshowto.datasciencecentral.com/sensitivity-vs-specificity-statistics/)
+
+New multiple-sample testing in Italy:
+![](https://www.ilgazzettino.it/uploads/ckfile/202003/coronavirus-come-si-fa-tampone_24083934.jpg)

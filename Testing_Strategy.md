@@ -59,6 +59,8 @@ positive. All the seven patients showed PCR positive for the second swab. These 
 
 [A serological assay to detect SARS-CoV-2 seroconversion in humans](https://www.medrxiv.org/content/10.1101/2020.03.17.20037713v1):   The assays are sensitive and specific, allowing for screening and identification of COVID19 seroconverters using human plasma/serum as early as 3 days post symptom onset. Importantly, these assays do not require handling of infectious virus, can be adjusted to detect different antibody types and are amendable to scaling. 
 
+
+
 Some news coverage with references:
   * [New blood tests for antibodies could show true scale of coronavirus pandemic](https://www.sciencemag.org/news/2020/03/new-blood-tests-antibodies-could-show-true-scale-coronavirus-pandemic)
   * [Why a Tiny Colorado County Can Offer COVID-19 Tests to Every Resident](https://www.theatlantic.com/science/archive/2020/03/coronavirus-tests-everyone-tiny-colorado-county/608590/)

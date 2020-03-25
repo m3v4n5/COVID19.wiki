@@ -27,6 +27,7 @@ If I were making it up, for patients who walk in the ER I would:
 For convalescent patients:
   1. I think the serologic tests will remain positive after a patient ceases to be infectious, so you only have the PCR tests.  Do whichever is fastest and look for 2 negative results on consecutive days.
 
+In any case, record all data in such a way that it can be used in statistical analysis studies.  I'm sure there are ethical and privacy complications here.  The data could be limited to a list of dated test results for each patient (presumably identified by a serial number).  There are a ton of great analysis techniques out there that could combine test results given some data to train on.
 
 ### Testing Resources
  [SARS-COV-2 Diagnostic Pipeline](https://www.finddx.org/covid-19/pipeline/): a vast collection of available tests

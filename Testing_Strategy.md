@@ -43,8 +43,6 @@ These tests can be fairly sensitive, but may not be very specific.
 
 These tests can be highly sensitive and quite specific, but they depend on a developed immune response.  The only noted false positives due to the presence of other hCoV viruses is from SARS-CoV (the original, 2002).  ELISA titers and GICA strips give similar results when testing for IgM and IgG antibodies.
 
-[A serological assay to detect SARS-CoV-2 seroconversion in humans](https://www.medrxiv.org/content/10.1101/2020.03.17.20037713v1): 
-
 [Evaluation of recombinant nucleocapsid and spike proteins for
 2 serological diagnosis of novel coronavirus disease 2019 (COVID-19)](https://www.medrxiv.org/content/10.1101/2020.03.17.20036954v1): Two recombinant proteins with the highest ELISA titers were chosen to develop a sandwich-format GICA strip to detect total 5 antibodies (IgM and IgG) against HCoV-19. The performance of the GICA strip, 6 which was evaluated with 814 clinical samples, showed a high detection sensitivity
 7 (86.89%) and specificity (99.39%) with samples from COVID-19-infected patients. 
@@ -58,6 +56,8 @@ between ELISA and GICA (IgM+ IgG).
 
 [Profiling Early Humoral Response to Diagnose Novel Coronavirus Disease (COVID-19) (March 21)](https://academic.oup.com/cid/advance-article/doi/10.1093/cid/ciaa310/5810754): This characterization of adaptive immune response shows relatively slow onset IgA and IgM detectable on day 5(IQR 3-6) after symptom onset. IgG detected on day 14(IQR 10-18).   Authors say "To further evaluate the performance of anti-SARS-CoV2 IgM in COVID-19 diagnosis, we analyzed the data from the 26 confirmed cases who had two serial plasma samples together with paired throat swabs within a four-day interval. Among them, seven patients showed PCR negative when testing the first swab, but six patients showed IgM
 positive. All the seven patients showed PCR positive for the second swab. These results suggest that IgM ELISA assay can increase the positive detection rate when combined with the PCR method and can be used for the early diagnosis of COVID-19 infections."
+
+[A serological assay to detect SARS-CoV-2 seroconversion in humans](https://www.medrxiv.org/content/10.1101/2020.03.17.20037713v1):   The assays are sensitive and specific, allowing for screening and identification of COVID19 seroconverters using human plasma/serum as early as 3 days post symptom onset. Importantly, these assays do not require handling of infectious virus, can be adjusted to detect different antibody types and are amendable to scaling. 
 
 Some news coverage with references:
   * [New blood tests for antibodies could show true scale of coronavirus pandemic](https://www.sciencemag.org/news/2020/03/new-blood-tests-antibodies-could-show-true-scale-coronavirus-pandemic)

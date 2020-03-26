@@ -28,7 +28,7 @@ News:
 
 ### CT Scan
 
-These tests can be fairly sensitive, but may not be very specific.  The trade-off between these sensitivity and specificity depends on the experience and expectations of the person examining the images.  For example, if you expect everyone to have COVID, as they did in Wuhan, you may get >90% sensitivity, but only 25% specificity, by essentially assuming that anyone with any unusual findings is COVID positive.
+These tests can be fairly sensitive, but may not be very specific.  The trade-off between thes sensitivity and specificity depends on the experience and expectations of the person examining the images.  For example, if you expect everyone to have COVID, as they did in Wuhan, you may get >90% sensitivity, but only 25% specificity, by essentially assuming that anyone with any unusual findings is COVID positive.
 
 [Clinical Characteristics of Coronavirus Disease 2019 in China](https://www.nejm.org/doi/full/10.1056/NEJMoa2002032): In the study, 86% (n = 840) of patients had CT findings suggesting infection. Positive CT findings included ground-glass opacity, local patchy shadowing, bilateral patchy shadowing, or interstitial abnormalities. Additionally, no radiographic or CT abnormality was found in 17.9% (n = 157) of patients with non-severe disease and in 2.9% (n = 5) of patients with severe disease.
 
@@ -42,7 +42,6 @@ These tests can be fairly sensitive, but may not be very specific.  The trade-of
 ## Serologic
 
 These tests can be highly sensitive and quite specific, but they depend on a developed immune response.  The only noted false positives due to the presence of other HCoV viruses (cross-reactivity) is from SARS-CoV (the original, 2002).  ELISA titers and GICA strips give similar results when testing for IgM and IgG antibodies.
-
 [Less specific blood work](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.azfz4hj6yd1g) may also be useful in providing fast, low-cost testing.
 
 [Evaluation of recombinant nucleocapsid and spike proteins for
@@ -74,24 +73,18 @@ Some news coverage with references:
   2. **test people when they walk in the ER door**: same as above, you want a low false negative rate (high sensitivity) and a quick turn around
   3. **definitive diagnostic**: this is to make sure that you are really dealing with COVID, so high selectivity is required.  Turn around time is probably not so critical.  Faster is always better, but you might have a few days.
 
-### Questions
-  * **How can we best use the available data?** If this is about the epidemiological characterization, I think the answer is simple: lock down now, ask questions later.
-  * **Do we need different data?** If your tests are currently slow and insensitive (i.e., a single OP or NP PCR), then yes.  This gets to the objectives listed above.
-  * **What would be the critical data?** This gets to the objectives listed above.
-  * **Is there a role for rapid testing?** Yes.  See objectives.
-  * **What is the best way to validate new tests?**  To the degree possible, perform multiple tests on each patient at multiple times (and record all the results).  The PCR tests are very specific (few false positives), so PCR positive results will allow you to evaluate the sensitivity of the new test.  Since most of these tests are at least fairly sensitive, the specificity of test can be found from the number of times it produces the only positive result (which is presumably a false positive if all other test are negative).  I'm sure I can ask someone here at MIT to produce a full statistical analysis of how this would work, but I guess that a simple approach will be sufficient to figure out which tests are effective and which are not.
+### Example
 
-### Procedure
+This is naive, but I hope it coveys some sort of message about the statistics of these tests. 
 
-This is going to be naive, so forgive me, but I hope it coveys some sort of message about the statistics of these tests. 
-
-If I were making it up, for patients who walk in the ER I would:
+For patients who walk in the ER I would:
  ![Admit Path](https://github.com/m3v4n5/COVID19/blob/master/COVID_admit.png)
 
 Some terms in the above graphic:
-  * Screen - an experienced physician can do this quickly and accurately (say 80% sensitive and 50% specific, depending on who they expect to walk through the door).  The output is assumed to be positive, inconclusive, or negative.  (I'm sure there are established screening guidelines, but I did not find them.  For a review of clinical presentation info, look [here](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.c81xvkr53t4m).)
-  * Quick tests - these are serologic and PCR tests.  For PCR, sample from multiple sites for each test (e.g., NP and OP).  If this is impractical, just get multiple OP swabs.  The PCR and immunological test are very specific, so **any one positive result** is sufficient to make this a presumed COVID case.
-[Other blood work](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.azfz4hj6yd1g) may provide less specific clues.  A positive result here with all negative PCR and immunological results should be considered inconclusive.  If all results are negative, move to non-COVID treatment. 
+  * Screen - an experienced physician can do this quickly and accurately.  The output could to be positive, inconclusive, or negative, with "inconclusive" being a broad category in which more testing is required.  (I'm sure there are established screening guidelines, but I did not find them.  For a review of clinical presentation info, look [here](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.c81xvkr53t4m).)
+  * Quick tests - these are (or should be) serologic and PCR tests.  For PCR, sample NP and OP for each test.  The PCR and immunological test are very specific, so **any one positive result** is sufficient to make this a presumed COVID case.
+[Other blood work](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.azfz4hj6yd1g) and 
+[lung ultrasounds](https://www.europeanreview.org/article/20549) may provide less specific results.  A positive result here with all negative PCR and immunological results should be considered inconclusive.  If all results are negative, move to non-COVID treatment. 
   * Slower, more expensive tests - Chest CT is relatively expensive and low-throughput.  As such, [it is **not recommended** as a first-line test](https://www.acr.org/Advocacy-and-Economics/ACR-Position-Statements/Recommendations-for-Chest-Radiography-and-CT-for-Suspected-COVID19-Infection).  However, if other tests are inconclusive, a chest CT (and other more expensive/slower tests) may be warranted.  Also, repeating the quick tests a day later may provide conclusive results, though this obviously requires at least 24 hours.
   * For positive patients, follow published guidelines
      * [MGH](https://drive.google.com/file/d/1tXWtBLJJm1Y51q14XhRm5WgV5-WEcW63/view)
@@ -103,13 +96,20 @@ For exposure to COVID:
 
 
 For convalescent patients:
-  1. I think the serologic tests would need to look only for IgM antibodies, as IgG antibodies will be present for months. 
+  1. I think the serologic tests would need to look only for IgM antibodies, as IgG antibodies may be present for months. 
  Even so, patients may remain IgM positive after they cease to be infectious.
   2. The PCR tests measure viral load directly, so do whichever is fastest and look for negative results on at least 2 consecutive days.
-
-In any case, record all data in such a way that it can be used in statistical analysis studies.  I'm sure there are ethical and privacy complications here.  The data could be limited to a list of dated test results for each patient (presumably identified by a serial number).  There are a ton of great analysis techniques out there that could combine test results given some data to train on.
 
 
 ## Sensitivity, Specificity, Positive Predictive Value, ...
 
-[A word about statistics](https://www.statisticshowto.datasciencecentral.com/sensitivity-vs-specificity-statistics/)
+Sensitivity = true positives / actually positive for this condition
+  * (1 - Sensitivity) = false negatives / actually positive for this condition
+  * So a 90% sensitivity means that you will get negative results for 10% of tests on positive patients
+
+Selectivity = true negatives / actually negative for this condition
+  * (1 - Selectivity) = false positives / actually positive for this condition
+  * So a 90% selectivity means that you will get positive results for 10% of tests on negative patients
+
+![](https://www.statisticshowto.datasciencecentral.com/wp-content/uploads/2015/03/positive-predictive-value.jpg)
+[Statistics How To](https://www.statisticshowto.datasciencecentral.com/sensitivity-vs-specificity-statistics/)

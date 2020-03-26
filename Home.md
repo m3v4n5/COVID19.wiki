@@ -3,7 +3,7 @@
 ***
 ### News
 
-[The 4 Key Reasons the U.S. Is So Behind on Coronavirus Testing](https://amp.theatlantic.com/amp/article/607954/): lack of access to virus samples, and ... "even though some hospitals actually have the new, functional CDC tests, the extraction machines and reagents that are used to perform them are in short supply. “We’ve been pleading to the research laboratories to please, if they have RNA-extraction machines, to give them to the hospital,” says Michael Mina, an associate medical director in the department of pathology at Brigham and Women’s Hospital in Boston."
+[The 4 Key Reasons the U.S. Is So Behind on Coronavirus Testing](https://amp.theatlantic.com/amp/article/607954/): lack of access to virus samples, and ... "even though some hospitals actually have the new, functional CDC tests, the extraction machines and reagents that are used to perform them are in short supply. “We’ve been pleading to the research laboratories to please, if they have RNA-extraction machines, to give them to the hospital,” says Michael Mina, an associate medical director in the department of pathology at Brigham and Women’s Hospital in Boston."  (similar article in [Wired](https://www.wired.com/story/everything-you-need-to-know-about-coronavirus-testing/amp))
 
 [Supply Chain Outlook](http://news.mit.edu/2020/sheffi-global-supply-chain-covid-19-0325): across industries, here is that to expect.
 

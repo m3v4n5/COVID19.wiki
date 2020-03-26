@@ -22,8 +22,8 @@
 
 Updated Regularly:
   * [Situation Reports](http://www.centerforhealthsecurity.org/resources/COVID-19/COVID-19-SituationReports.html): Daily summaries of news around the world
-  * [Harvard Medical School curriculum](https://docs.google.com/document/d/13JfRRw1GEIKz4JCde8WcQBCHnu-7nn11P_z0dHov1eA/preview): plan is to keep this updated on Fridays with new findings and protocols. Well references with embedded links.  Pages 22, 27 and 32 of Module 1 were most interesting summaries of new results for me. There are multiple modules (4), and I recommend 1 and 3.
-  * [Phylogenetic analysis of the virus and its global spread](https://nextstrain.org/ncov):  The [narrative slide deck](https://nextstrain.org/ncov) they created is maybe more approachable while still allowing you to interact with the data.
+  * [Harvard Medical School curriculum](https://docs.google.com/document/d/13JfRRw1GEIKz4JCde8WcQBCHnu-7nn11P_z0dHov1eA/preview): plan is to keep this updated on Fridays with new findings and protocols. Well references with embedded links.
+  * [Phylogenetic analysis of the virus and its global spread](https://nextstrain.org/ncov):  The [narrative slide deck](https://nextstrain.org/ncov) they created is more approachable while still allowing you to interact with the data.
 
 Maps and Graphs:
   * [COVID Tracking USA](https://covidtracking.com/data/): total and state-by-state breakdown

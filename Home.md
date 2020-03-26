@@ -3,13 +3,13 @@
 ***
 ### News
 
-[On the Front Line in NYC, March 24](https://mobile.twitter.com/Craig_A_Spencer/status/1242302400762908685): OMG.  This is going to get very bad.
+[On the Front Line in NYC, March 24](https://mobile.twitter.com/Craig_A_Spencer/status/1242302400762908685): This is going to get very bad.
 
 [Loss of Smell](https://www.nytimes.com/2020/03/22/health/coronavirus-symptoms-smell-taste.html): a telltale symptom of COVID-19?
 
 [NPR Viral Half-life](https://www.npr.org/sections/health-shots/2020/03/14/811609026/the-new-coronavirus-can-live-on-surfaces-for-2-3-days-heres-how-to-clean-them): how to clean
 
-[NEJM Viral Half-life](https://www.nejm.org/doi/full/10.1056/NEJMc2004973): implies that aerosols are a problem. $#!%.
+[NEJM Viral Half-life](https://www.nejm.org/doi/full/10.1056/NEJMc2004973): implies that aerosols are a problem.
 
 [Pueyo - true vs. known cases](https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca): with a 6 day doubling time, a 17 day delay from infection to death, and a 1% fatality rate, every fatality represents 800 true cases in the community.
 
@@ -87,13 +87,11 @@ droplets, not by airborne transmission." No reference given.
 
 [JAMA on Masks](https://jamanetwork.com/journals/jama/fullarticle/2762694): Makes the familiar statement that masks should not be used by healthy people, and yet should be used by healthcare workers.  In both cases this is to avoid contracting COVID19.  Unclear if the difference is a matter of training, exposure, or supply.
 
-Kate - "Corona viruses in general are fragile when dry and so it is very likely that this one is only transmissible by droplets" [See also [MDPI](https://doi.org/10.3390/v11020174), [NIH](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2863430/)].
-
 [Wuhan Bus Study, Mar 6](https://www.scmp.com/news/china/science/article/3074351/coronavirus-can-travel-twice-far-official-safe-distance-and-stay): Claims that transmission is aerosol, but the study appears to ignore fomites (transmission via surfaces).  Their claim of aerosol transmission also seems contrary to their statement that masks (presumably not N95) are effective.
 
 [Commentary on aerosol transmission](https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-019-3707-y): includes review of transmission mechanisms, and desiccation of droplets to form aerosols.  [(see also DBS)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf)
 
-[SARS-CoV-2 on Surfaces: review](https://www.journalofhospitalinfection.com/article/S0195-6701(20)30046-3/fulltext): figure a week to be safe.  And here is an older study of [SAR1 from 2010](https://academic.oup.com/cid/article/41/7/e67/310340).
+[SARS-CoV-2 on Surfaces: review](https://www.journalofhospitalinfection.com/article/S0195-6701(20)30046-3/fulltext): figure 3 days to be safe.  And here is an older study of [SAR1 from 2010](https://academic.oup.com/cid/article/41/7/e67/310340).
 
 [Flu virus and Sunlight](https://doi-org.libproxy.mit.edu/10.1111/j.1751-1097.2007.00177.x): in the summer, a few hours in the sun is good enough.  At the equinox at ~40 degrees latitude, you need a day.  In the winter at this latitude, forget it.
 
@@ -108,7 +106,7 @@ N95 respirators are required if you are dealing with airborne (i.e., sub-2 micro
 [Respirator Types](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html):
 N95 is the minimum requirement for airborne protection.  Better ones are N99, N100, P95... where the number refers to the fraction of 0.3 micron (and above) particles removed.  P types also remove oils.
 
-Secondary message: the seal is the whole point.  If it leaks, it won't work well.  And this is why typical "surgical masks" don't do the job.  (On the above CDC page, follow the "CFR 1910.134 Appendix B-1" link and search for "User Seal Check Procedures (Mandatory)" for more info, or checkout this [humorous CDC infographic](https://www.cdc.gov/niosh/npptl/pdfs/FacialHairWmask11282017-508.pdf).
+Secondary message: the seal is the whole point.  If it leaks, it won't work well.  And this is why typical "surgical masks" don't do the job.  (On the above CDC page, follow the "CFR 1910.134 Appendix B-1" link and search for "User Seal Check Procedures (Mandatory)" for more info, or checkout this [CDC infographic](https://www.cdc.gov/niosh/npptl/pdfs/FacialHairWmask11282017-508.pdf).
 Yes, someone at the CDC documented all known styles of facial hair, including the Zappa, the Zorro and the Fu Manchu.)
 
 ***

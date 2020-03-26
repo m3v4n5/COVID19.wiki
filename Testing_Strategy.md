@@ -17,7 +17,7 @@ These tests are highly specific, but may lack sensitivity.  Using the standard R
 
 [Detection of SARS-CoV-2 in Different Types of Clinical Specimens (March 11)](https://jamanetwork.com/journals/jama/fullarticle/2762997): Bronchoalveolar lavage fluid specimens showed the highest positive rates (14 of 15; 93%), followed by sputum (72 of 104; 72%), nasal swabs (5 of 8; 63%), fibrobronchoscope brush biopsy (6 of 13; 46%), pharyngeal swabs (126 of 398; 32%), feces (44 of 153; 29%), and blood (3 of 307; 1%). None of the 72 urine specimens tested positive.
 
-Multiple-sample [testing in Italy](https://www.google.com/url?q=https://www.ilgazzettino.it/nordest/primopiano/coronavirus_tampone_come_si_fa_fa_male-5129854.html&sa=D&source=hangouts&ust=1585191403021000&usg=AFQjCNGSBj_MXMNdBK6hKVH3GQtd4ANdUQ): highly specific, fairly sensitive, and quick (4-6 hours) at least in Italy (more info [here](https://www.ilsole24ore.com/art/quanti-se-ne-fanno-quanto-costano-chi-paga-tutto-quel-che-c-e-sapere-test-tampone-ADYu6fD) in Italian)
+Multiple-sample [testing in Italy](https://www.google.com/url?q=https://www.ilgazzettino.it/nordest/primopiano/coronavirus_tampone_come_si_fa_fa_male-5129854.html): highly specific, fairly sensitive, and quick (4-6 hours) at least in Italy (more info [here](https://www.ilsole24ore.com/art/quanti-se-ne-fanno-quanto-costano-chi-paga-tutto-quel-che-c-e-sapere-test-tampone-ADYu6fD) in Italian)
 ![test sequence](https://www.ilgazzettino.it/uploads/ckfile/202003/coronavirus-come-si-fa-tampone_24083934.jpg)
 
 News:

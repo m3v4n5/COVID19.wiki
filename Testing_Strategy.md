@@ -108,9 +108,9 @@ Sensitivity = true positives / actually positive for this condition
   * (1 - Sensitivity) = false negatives / actually positive for this condition
   * So a 90% sensitivity means that you will get negative results for 10% of tests on positive patients
 
-Selectivity = true negatives / actually negative for this condition
-  * (1 - Selectivity) = false positives / actually negative for this condition
-  * So a 90% selectivity means that you will get positive results for 10% of tests on negative patients
+Specificity = true negatives / actually negative for this condition
+  * (1 - Specificity) = false positives / actually negative for this condition
+  * So a 90% specificity means that you will get positive results for 10% of tests on negative patients
 
 ![](https://www.statisticshowto.datasciencecentral.com/wp-content/uploads/2015/03/positive-predictive-value.jpg)
 

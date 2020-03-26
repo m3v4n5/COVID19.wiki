@@ -7,10 +7,6 @@
 
 [Loss of Smell](https://www.nytimes.com/2020/03/22/health/coronavirus-symptoms-smell-taste.html): a telltale symptom of COVID-19?
 
-[NPR Viral Half-life](https://www.npr.org/sections/health-shots/2020/03/14/811609026/the-new-coronavirus-can-live-on-surfaces-for-2-3-days-heres-how-to-clean-them): how to clean
-
-[NEJM Viral Half-life](https://www.nejm.org/doi/full/10.1056/NEJMc2004973): implies that aerosols are a problem.
-
 [Pueyo - true vs. known cases](https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca): with a 6 day doubling time, a 17 day delay from infection to death, and a 1% fatality rate, every fatality represents 800 true cases in the community.
 
 [Stat - pressure on US healthcare, March 11](https://www.statnews.com/2020/03/10/simple-math-alarming-answers-covid-19/): their math says that by early May, if not before, we will running out of hospital beds.
@@ -81,6 +77,10 @@ Background Info:
 [Stat - airborne? (March 20)](https://www.statnews.com/2020/03/16/coronavirus-can-become-aerosol-doesnt-mean-doomed/): but only sometimes
 
 [Medlinks - airborne? (March 20)](https://www.mdlinx.com/internal-medicine/article/6487): sort of
+
+[NPR Viral Half-life](https://www.npr.org/sections/health-shots/2020/03/14/811609026/the-new-coronavirus-can-live-on-surfaces-for-2-3-days-heres-how-to-clean-them): how to clean
+
+[NEJM Viral Half-life](https://www.nejm.org/doi/full/10.1056/NEJMc2004973): implies that aerosols are a problem.
 
 [WHO Guidance](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/technical-guidance/infection-prevention-and-control) on [Rational Gear Use (PPE)](https://apps.who.int/iris/bitstream/handle/10665/331215/WHO-2019-nCov-IPCPPE_use-2020.1-eng.pdf) and [Masks](https://www.who.int/publications-detail/advice-on-the-use-of-masks-in-the-community-during-home-care-and-in-healthcare-settings-in-the-context-of-the-novel-coronavirus-(2019-ncov)-outbreak): "Based on the available evidence, the COVID-19 virus is transmitted between people through close contact and
 droplets, not by airborne transmission." No reference given.

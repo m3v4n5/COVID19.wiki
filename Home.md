@@ -4,7 +4,7 @@
 ### News
 [RNA Extraction Kits for COVID-19 Tests Are in Short Supply in US](https://www.the-scientist.com/news-opinion/rna-extraction-kits-for-covid-19-tests-are-in-short-supply-in-us-67250): lack of access to virus samples, and test kits, PCR reagent.  (Related articles in [the Atlantic](https://amp.theatlantic.com/amp/article/607954/) and [Wired](https://www.wired.com/story/everything-you-need-to-know-about-coronavirus-testing/amp).)
 
-[Supply Chain Outlook](http://news.mit.edu/2020/sheffi-global-supply-chain-covid-19-0325): across industries, here is that to expect.
+[Supply Chain Outlook](http://news.mit.edu/2020/sheffi-global-supply-chain-covid-19-0325): across industries, here is what to expect.
 
 [On the Front Line in NYC, March 24](https://mobile.twitter.com/Craig_A_Spencer/status/1242302400762908685): This is already very bad, and it will get much worse.
 

@@ -11,7 +11,7 @@
 
 ## PCR
 
-These tests are highly specific, but may lack sensitivity.  Using the standard RT-PCT test a single OP swab will have ~60% sensitivity (half of infected patients will come back negative), a single NP ~70%, OP and NP together ~80%.  New ddPCR test claim higher sensitivity ~90% while maintaining high specificity.  In Italy and China, the turn-around time on RT-PCR tests is 4-6 hours.
+These tests are highly specific, but may lack sensitivity.  Using the standard RT-PCT test a single OP swab will have ~60% sensitivity (40% false negatives for infected patients), a single NP ~70%, OP and NP together ~80%.  New ddPCR test claim higher sensitivity ~90% while maintaining high specificity.  In Italy and China, the turn-around time on RT-PCR tests is 4-6 hours.
 
 [ddPCR: a more sensitive and accurate tool for SARS-CoV-2 detection in low viral load specimens](https://www.medrxiv.org/content/10.1101/2020.02.29.20029439v1): accuracy of ddPCR for clinical detection is 94.3%.  (This is the average of sensitivity and specificity.  They do not give them separately, but even assuming that the specificity is 100%, the sensitivity would still be ~90%.)
 

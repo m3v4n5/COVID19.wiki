@@ -20,12 +20,12 @@
 Updated Regularly:
   * [Situation Reports](http://www.centerforhealthsecurity.org/resources/COVID-19/COVID-19-SituationReports.html): Daily summaries of news around the world
   * [Harvard Medical School curriculum](https://docs.google.com/document/d/13JfRRw1GEIKz4JCde8WcQBCHnu-7nn11P_z0dHov1eA/preview): plan is to keep this updated on Fridays with new findings and protocols. Well references with embedded links.
-  * [Financial Times - Coronavirus tracked](https://www.ft.com/coronavirus-latest): the latest figures as the pandemic spreads
   * [Phylogenetic analysis of the virus and its global spread](https://nextstrain.org/ncov):  The [narrative slide deck](https://nextstrain.org/ncov) they created is more approachable while still allowing you to interact with the data.
 
 Maps and Graphs:
   * [COVID Tracking USA](https://covidtracking.com/data/): total and state-by-state breakdown
   * [Johns Hopkins](https://systems.jhu.edu/research/public-health/ncov/) [COVID-19 Map](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
+  * [Financial Times - Coronavirus tracked](https://www.ft.com/coronavirus-latest): the latest figures as the pandemic spreads
   * [Action Tracker](https://www.aei.org/covid-2019-action-tracker/): Map/summary of mitigation strategies in the US, by state and sometimes by city
   * [COVID Graph](https://www.covidgraph.com/p/coronavirus.html):  Mostly repeat information from other sites, but the age repartition by country (China, Italy, Spain) I haven't found elsewhere. There are also some charts for symptoms and comorbidities using Italy data
   * [NYT Spread Prediction](https://www.nytimes.com/interactive/2020/03/20/us/coronavirus-model-us-outbreak.html): check back and see how we are doing.  Breakdown by state at [COVID Act Now](https://covidactnow.org/).

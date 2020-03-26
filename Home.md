@@ -2,8 +2,7 @@
 
 ***
 ### News
-
-[The 4 Key Reasons the U.S. Is So Behind on Coronavirus Testing](https://amp.theatlantic.com/amp/article/607954/): lack of access to virus samples, and test kits, PCR reagents... "even though some hospitals actually have the new, functional CDC tests, the extraction machines and reagents that are used to perform them are in short supply. “We’ve been pleading to the research laboratories to please, if they have RNA-extraction machines, to give them to the hospital,” says Michael Mina, an associate medical director in the department of pathology at Brigham and Women’s Hospital in Boston."  (similar article in [Wired](https://www.wired.com/story/everything-you-need-to-know-about-coronavirus-testing/amp))
+[RNA Extraction Kits for COVID-19 Tests Are in Short Supply in US](https://www.the-scientist.com/news-opinion/rna-extraction-kits-for-covid-19-tests-are-in-short-supply-in-us-67250): lack of access to virus samples, and test kits, PCR reagent.  Similar articles in [the Atlantic](https://amp.theatlantic.com/amp/article/607954/) and [Wired](https://www.wired.com/story/everything-you-need-to-know-about-coronavirus-testing/amp)).
 
 [Supply Chain Outlook](http://news.mit.edu/2020/sheffi-global-supply-chain-covid-19-0325): across industries, here is that to expect.
 

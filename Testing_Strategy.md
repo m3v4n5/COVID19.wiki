@@ -75,14 +75,14 @@ Some news coverage with references:
 
 ### Example
 
-This is naive, but I hope it coveys some sort of message about the statistics of these tests. 
+This is naive, but I hope it coveys the message about the statistics of these tests. 
 
 For patients who walk in the ER I would:
  ![Admit Path](https://github.com/m3v4n5/COVID19/blob/master/COVID_admit.png)
 
 Some terms in the above graphic:
   * Screen - an experienced physician can do this quickly and accurately.  The output could to be positive, inconclusive, or negative, with "inconclusive" being a broad category in which more testing is required.  (I'm sure there are established screening guidelines, but I did not find them.  For a review of clinical presentation info, look [here](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.c81xvkr53t4m).)
-  * Quick tests - these are (or should be) serologic and PCR tests.  For PCR, sample NP and OP for each test.  The PCR and immunological test are very specific, so **any one positive result** is sufficient to make this a presumed COVID case.
+  * Quick tests - these are (or can be) serologic and PCR tests.  For PCR, sample NP and OP for each test.  The PCR and immunological test are very specific, so **any one positive result** is sufficient to make this a presumed COVID case.
 [Other blood work](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.azfz4hj6yd1g) and 
 [lung ultrasounds](https://www.europeanreview.org/article/20549) may provide less specific results.  A positive result here with all negative PCR and immunological results should be considered inconclusive.  If all results are negative, move to non-COVID treatment. 
   * Slower, more expensive tests - Chest CT is relatively expensive and low-throughput.  As such, [it is **not recommended** as a first-line test](https://www.acr.org/Advocacy-and-Economics/ACR-Position-Statements/Recommendations-for-Chest-Radiography-and-CT-for-Suspected-COVID19-Infection).  However, if other tests are inconclusive, a chest CT (and other more expensive/slower tests) may be warranted.  Also, repeating the quick tests a day later may provide conclusive results, though this obviously requires at least 24 hours.

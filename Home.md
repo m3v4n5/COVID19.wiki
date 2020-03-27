@@ -46,7 +46,7 @@ Background Info:
 
 [Fatality vs. Age](https://www.medrxiv.org/content/10.1101/2020.03.04.20031104v1): the message is that this looks bad for the elderly, reaching 36% fatality rate for people over 80.
 
-[Diamond Princess](https://www.businessinsider.com/how-diamond-princess-cruise-ship-coronavirus-quarantine-went-wrong-2020-2): What went wrong?  The message: Poor hygiene in isolation allowed for slow spread.  Isolation with no hygienic measures would have been worse, but things could have been done better [[JTM](https://academic.oup.com/jtm/advance-article/doi/10.1093/jtm/taaa030/5766334)].
+[Diamond Princess](https://www.businessinsider.com/how-diamond-princess-cruise-ship-coronavirus-quarantine-went-wrong-2020-2): What went wrong?  The message: Poor hygiene in isolation allowed for slow spread.  Isolation with no hygienic measures would have been worse, but things could have been done better [[JTM](https://academic.oup.com/jtm/advance-article/doi/10.1093/jtm/taaa030/5766334)], [[IDM](https://www.sciencedirect.com/science/article/pii/S2468042720300063)].
 
 
 ***

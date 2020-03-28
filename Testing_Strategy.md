@@ -77,7 +77,7 @@ Some news coverage with references:
 
 This is naive, but I hope it coveys the message about the statistics of these tests. 
 
-For patients who walk in the ER I would:
+For patients who walk into the ED I would:
  ![Admit Path](https://github.com/m3v4n5/COVID19/blob/master/COVID_admit.png)
 
 Some terms in the above graphic:

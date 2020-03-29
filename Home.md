@@ -52,11 +52,17 @@ Background Info:
 
 [Diamond Princess](https://www.businessinsider.com/how-diamond-princess-cruise-ship-coronavirus-quarantine-went-wrong-2020-2): What went wrong?  The message: Poor hygiene in isolation allowed for slow spread.  Isolation with no hygienic measures would have been worse, but things could have been done better [[JTM](https://academic.oup.com/jtm/advance-article/doi/10.1093/jtm/taaa030/5766334)], [[IDM](https://www.sciencedirect.com/science/article/pii/S2468042720300063)].
 
+***
+### Treatment
+
+[One pageer](https://www.onepagericu.com): for the ICU
+
+[COVID-19: combining antiviral and anti-inflammatory treatments](https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(20)30132-8/fulltext): Ruxolitinib might be [promising](http://www.livornotoday.it/cronaca/coronavirus-farmaco-sperimentazione-livorno-ospedale.html).
 
 ***
 ### Testing and Containment
 
-[Dawn's Testing Strategy](Testing_Strategy): a summary of what is known as of March 24.
+[Testing Strategy](Testing_Strategy): a summary of what is known as of March 24.
 
 [Feasibility of controlling COVID-19 outbreaks by isolation of cases and contacts, Feb 28](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(20)30074-7/fulltext): A mathematical approach to understanding what might work.  The message:"The effectiveness of isolation of cases and contacts to control outbreaks of COVID-19 depends on the precise characteristics of transmission, which remain unclear at the present time. Using the current best understanding, around 80% of symptomatic contacts must be traced and isolated to control over 80% of outbreaks in the model. Future research on the transmission characteristics could improve precision on control estimates."
 

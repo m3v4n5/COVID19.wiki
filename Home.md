@@ -63,6 +63,7 @@ Background Info:
 
 **[Guide to pharmacology](https://www.guidetopharmacology.org/coronavirus.jsp)**: top level list of what is known and being tested with links to other resources.  **Very useful.**
 
+[At the Epicenter in Italy - Changing Perspectives [NEJM, Mar 21]](https://catalyst.nejm.org/doi/full/10.1056/CAT.20.0080): "The situation here is dismal as we operate well below our normal standard of care. Wait times for an intensive care bed are hours long. Older patients are not being resuscitated and die alone without appropriate palliative care" ... "we are learning that hospitals might be the main Covid-19 carriers" ... "Home care and mobile clinics avoid unnecessary movements and release pressure from hospitals. Early oxygen therapy, pulse oximeters, and nutrition can be delivered to the homes of mildly ill and convalescent patients"
 
 [COVID-19: combining antiviral and anti-inflammatory treatments](https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(20)30132-8/fulltext): Ruxolitinib might be [promising](http://www.livornotoday.it/cronaca/coronavirus-farmaco-sperimentazione-livorno-ospedale.html), see also [[Nature](https://www.nature.com/articles/d41587-020-00003-1)] and [[CEBM](https://www.cebm.net/covid-19/registered-trials-and-analysis/)]
 

@@ -61,7 +61,10 @@ Background Info:
 
 [One pager](https://www.onepagericu.com): for the ICU
 
-[COVID-19: combining antiviral and anti-inflammatory treatments](https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(20)30132-8/fulltext): Ruxolitinib might be [promising](http://www.livornotoday.it/cronaca/coronavirus-farmaco-sperimentazione-livorno-ospedale.html).
+**[Guide to pharmacology](https://www.guidetopharmacology.org/coronavirus.jsp)**: top level list of what is known and being tested with links to other resources.  **Very useful.**
+
+
+[COVID-19: combining antiviral and anti-inflammatory treatments](https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(20)30132-8/fulltext): Ruxolitinib might be [promising](http://www.livornotoday.it/cronaca/coronavirus-farmaco-sperimentazione-livorno-ospedale.html), see also [[Nature](https://www.nature.com/articles/d41587-020-00003-1)] and [[CEBM](https://www.cebm.net/covid-19/registered-trials-and-analysis/)]
 
 ***
 ### Testing and Containment

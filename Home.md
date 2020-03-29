@@ -55,7 +55,11 @@ Background Info:
 ***
 ### Treatment
 
-[One pageer](https://www.onepagericu.com): for the ICU
+[MGH](https://drive.google.com/file/d/1tXWtBLJJm1Y51q14XhRm5WgV5-WEcW63/view): treatment guidelines
+
+[Harvard](https://docs.google.com/document/d/1gjUuqTLi7xqMVzgWeYAFulmaIiKzhYY89PVOJJVvlNo/preview#heading=h.qv3y5gp6g2yy): treatment section in curriculum
+
+[One pager](https://www.onepagericu.com): for the ICU
 
 [COVID-19: combining antiviral and anti-inflammatory treatments](https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(20)30132-8/fulltext): Ruxolitinib might be [promising](http://www.livornotoday.it/cronaca/coronavirus-farmaco-sperimentazione-livorno-ospedale.html).
 

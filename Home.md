@@ -29,7 +29,7 @@ Maps and Graphs:
   * [Action Tracker](https://www.aei.org/covid-2019-action-tracker/): Map/summary of mitigation strategies in the US, by state and sometimes by city
   * [COVID Graph](https://www.covidgraph.com/p/coronavirus.html):  Mostly repeat information from other sites, but the age repartition by country (China, Italy, Spain) I haven't found elsewhere. There are also some charts for symptoms and comorbidities using Italy data
   * [NYT Spread Prediction](https://www.nytimes.com/interactive/2020/03/20/us/coronavirus-model-us-outbreak.html): check back and see how we are doing.  Breakdown by state at [COVID Act Now](https://covidactnow.org/).
-
+  * [Institute for Health Metrics and Evaluation - COVID Projections](https://covid19.healthdata.org/projections): some pretty grim predictions
 
 
 Background Info:

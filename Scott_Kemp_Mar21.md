@@ -1,8 +1,9 @@
->  From: "R. Scott Kemp" <rsk@mit.edu>
+>  From: "R. Scott Kemp"
+
 > Subject: [EXT] COVID research digest #4, March 21
+
 > Date: March 21, 2020 at 9:33:22 PM EDT
-> To: "R. Scott Kemp" <rsk@mit.edu>
->
+
 Big email today, as I am including more than the usual context. I plan to reduce the frequency of these to about twice per week.  
 
 ### Will seasonal change help?

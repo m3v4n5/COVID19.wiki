@@ -38,6 +38,7 @@ Background Info:
   * [EMCRIT](https://emcrit.org/ibcc/covid19/): A lot of information here.
   * [JAMA, Feb 28](https://jamanetwork.com/journals/jama/fullarticle/2762510): A useful overview.
   * [NIH](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3509683/), [MDPI](https://www.mdpi.com/1999-4915/11/2/174/htm): General info about Coronaviruses
+  * [A few words from Scott Kemp (March 29)](Scott_Kemp_Mar29): a lot of good reference links
   * [A few words from Scott Kemp (March 21)](Scott_Kemp_Mar21): a lot of good reference links
   * [A few words from Chris Beyrer](Chris_Beyrer_email): and a [video presentation](https://special.croi.capitalreach.com/) out of China from the CROI conference.
 

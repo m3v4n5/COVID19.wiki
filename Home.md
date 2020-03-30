@@ -45,7 +45,7 @@ Background Info:
 ***
 ### FAQ
 
-[Rational use of Masks](https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(20)30134-X/fulltext): if there are enough, wear them.  You don't know who might be infected (or if you are) and neither does anyone else.
+[Rational use of Masks](https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(20)30134-X/fulltext): if there are enough, wear them.  You don't know who might be infected (or if you are) and neither does anyone else.  See also this [NYT article](https://www.nytimes.com/2020/03/27/health/us-coronavirus-face-masks.html).
 
 [Will Summer help?](https://ccdd.hsph.harvard.edu/will-covid-19-go-away-on-its-own-in-warmer-weather/): probably not
 

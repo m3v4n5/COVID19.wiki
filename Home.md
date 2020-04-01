@@ -89,7 +89,9 @@ Background Info:
 ***
 ### Droplets, Respirators and other Transmission Info
 
-*Top Level Summary*: If you accept that this virus is not transmitted via an airborne path (long range, sub-10-micron particles), which seems likely, then go with a surgical mask (and eye protection) and wash/disinfect your hands frequently, and avoid touching your face.  However, if you want to protect yourself against airborne transmission, you will need a N95 or better mask and you will have to use it well.
+*Top Level Summary*: If you accept that this virus is not transmitted via an airborne path (long range, sub-10-micron particles), which seems likely, then go with a surgical mask (and eye protection) and wash/disinfect your hands frequently, and avoid touching your face.  However, if you want to protect yourself against small droplets (probably [relevant at short range](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf)), you will need a N95 or better mask and you will have to use it well.
+
+[Rational use of Masks](https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(20)30134-X/fulltext): if there are enough, wear them.  You don't know who might be infected (or if you are) and neither does anyone else.  See also this [NYT article](https://www.nytimes.com/2020/03/27/health/us-coronavirus-face-masks.html).
 
 [Droplets big and small "DBS" (March 16)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf): clouds of 1-10um droplets (post evaporation) dominate short-range transmission (1m for talking, 2m for coughing)
 

@@ -132,6 +132,8 @@ droplets, not by airborne transmission." No reference given.
 
 [Wash your veggies?](https://www.producebluebook.com/2020/03/11/coronavirus-doesnt-change-produce-washing-rules/#): just with water, as usual.
 
+[Surgical Masks](https://www.sciencedirect.com/topics/medicine-and-dentistry/surgical-mask): a general safety discussion
+
 [Infectious droplet sizes](https://royalsocietypublishing.org/doi/10.1098/rsif.2013.0560):
 The message: it is complicated, and we don't really know what size droplets are produced or important vectors.  It is clear that large droplets (> about 50 micros) will be roughly ballistic, and thus have relatively short range (and can contaminate surfaces).  Small droplets, on the other hand, change size rapidly (in seconds) while in flight due to evaporation.  They can become stable at a small size (even sub-micron), and then float around for a while. [(see also DBS)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf)
 

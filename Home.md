@@ -98,13 +98,15 @@ Epidemiological evidence suggests that, long-range airborne transmission is not 
 (see [[4]](https://www.ncbi.nlm.nih.gov/pubmed/19773292) for a review as a 2009).
 Furthermore, there is evidence that SARS2 can survive in aerosol form [[5]](https://www.nejm.org/doi/full/10.1056/NEJMc2004973).
 
-Surgical masks provide poor protection from small droplets [[6]](https://doi.org/10.1016/j.ajic.2007.07.008),
-while N95 masks can be effective [[7]](https://doi.org/10.1016/j.jhin.2020.02.021), but only if properly used 
-[[8]](https://onlinelibrary.wiley.com/doi/pdf/10.1111/jebm.12381)
-[[9]](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html)
-[[10]](https://www.fda.gov/medical-devices/personal-protective-equipment-infection-control/n95-respirators-and-surgical-masks-face-masks).
-Improvised masks (e.g., cotton) do very little [[11]](https://academic.oup.com/annweh/article/54/7/789/202744).
-Notably, these small droplets are produced even when wearing a surgical mask [[12]](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591312/).
+Surgical masks provide poor protection from small droplets [[6]](https://doi.org/10.1016/j.ajic.2007.07.008)
+[[7]](https://www.sciencedirect.com/science/article/abs/pii/S0195670113000698)
+[[8]](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2190272/),
+while N95 masks can be effective [[9]](https://doi.org/10.1016/j.jhin.2020.02.021), but only if properly used 
+[[10]](https://onlinelibrary.wiley.com/doi/pdf/10.1111/jebm.12381)
+[[11]](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html)
+[[12]](https://www.fda.gov/medical-devices/personal-protective-equipment-infection-control/n95-respirators-and-surgical-masks-face-masks).
+Improvised masks (e.g., cotton) do very little [[13]](https://academic.oup.com/annweh/article/54/7/789/202744).
+Notably, these small droplets are produced even when wearing a surgical mask [[14]](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591312/).
 
 
 ***

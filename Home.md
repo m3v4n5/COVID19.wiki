@@ -92,7 +92,7 @@ Background Info:
 *Top Level Summary*:
 Detailed modeling of droplet production while coughing and talking suggests that the short-range airborne route dominates exposure of respiratory infection during close contact [[1]](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1).  This model considers direct face-to-face talking and coughing, and finds that at distances less than 2 feet exposure due to inhaling small droplets is comparable to large-dropet exposure, while at larger distances the small-droplet route is dominant.
 
-[image]
+![[cough exposure plot]](https://github.com/m3v4n5/COVID19/blob/master/exposure_cough.png)
 
 Epidemiological evidence suggests that, long-range airborne transmission is not a dominant mechanism for SARS2 [[2]](https://doi.org/10.1016/j.micinf.2020.01.004).  This does not, however, rule out short-range airborne transmission as demonstrated in influenza transmission in an animal model [searching...].
 There is evidence that SARS2 can survive in aerosol form [[3]](https://www.nejm.org/doi/full/10.1056/NEJMc2004973).

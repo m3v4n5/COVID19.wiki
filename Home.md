@@ -106,6 +106,9 @@ while N95 masks can be effective [[7]](https://doi.org/10.1016/j.jhin.2020.02.02
 Improvised masks (e.g., cotton) do very little [[11]](https://academic.oup.com/annweh/article/54/7/789/202744).
 Notably, these small droplets are produced even when wearing a surgical mask [[12]](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591312/).
 
+
+***
+
 [Rational use of Masks](https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(20)30134-X/fulltext): if there are enough, wear them.  You don't know who might be infected (or if you are) and neither does anyone else.  See also this [NYT article](https://www.nytimes.com/2020/03/27/health/us-coronavirus-face-masks.html).
 
 [Droplets big and small "DBS" (March 16)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf): clouds of 1-10um droplets (post evaporation) dominate short-range transmission (1m for talking, 2m for coughing)

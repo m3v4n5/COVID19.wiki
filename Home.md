@@ -99,7 +99,7 @@ Epidemiological evidence suggests that, long-range airborne transmission is not 
 Furthermore, there is evidence that SARS2 can survive in aerosol form [[5]](https://www.nejm.org/doi/full/10.1056/NEJMc2004973).
 
 Surgical masks provide poor protection from small droplets [[6]](https://doi.org/10.1016/j.ajic.2007.07.008),
-while N95 masks can be effective [[7]](https://doi.org/10.1016/j.jhin.2020.02.021) if properly fit
+while N95 masks can be effective [[7]](https://doi.org/10.1016/j.jhin.2020.02.021), but only if properly used 
 [[8]](https://onlinelibrary.wiley.com/doi/pdf/10.1111/jebm.12381)
 [[9]](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html)
 [[10]](https://www.fda.gov/medical-devices/personal-protective-equipment-infection-control/n95-respirators-and-surgical-masks-face-masks).

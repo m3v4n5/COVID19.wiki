@@ -90,7 +90,7 @@ Background Info:
 ### Droplets, Respirators and other Transmission Info
 
 *Top Level Summary*:
-Detailed modeling of droplet production while coughing and talking suggests that the short-range airborne route dominates exposure during close contact [[1]](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1).  This model considers direct face-to-face talking and coughing, and finds that at distances less than 2 feet exposure due to inhaling small droplets is comparable to large-droplet exposure, while at larger distances the small-droplet route is dominant (see fig 7d from [1] below).
+Detailed modeling of droplet production while coughing and talking suggests that the short-range airborne route dominates exposure during close contact [[1]](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1).  This model considers direct face-to-face talking and coughing, and finds that at distances less than 2 feet exposure due to inhaling small droplets is comparable to large-droplet exposure, while at larger distances the small-droplet route is dominant (see fig 7d from [1] below).  This scenario maximizes large-droplet transmission (face-to-face, mouth and eyes open, same height, etc.), so more typical encounters will result in the small-droplet route (i.e., droplet inhalation) being dominant even at very short distances.
 
 ![[cough exposure plot]](https://github.com/m3v4n5/COVID19/blob/master/exposure_cough.png)
 

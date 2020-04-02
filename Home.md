@@ -99,9 +99,10 @@ Epidemiological evidence suggests that, long-range airborne transmission is not 
 Furthermore, there is evidence that SARS2 can survive in aerosol form [[5]](https://www.nejm.org/doi/full/10.1056/NEJMc2004973).
 
 Surgical masks provide poor protection from small droplets [[6]](https://doi.org/10.1016/j.ajic.2007.07.008),
-while N95 masks can be effective if properly fit [[7]](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html).
-Improvised masks (e.g., cotton) do very little [[8]](https://academic.oup.com/annweh/article/54/7/789/202744).
-Notably, these small droplets are produced even when wearing a surgical mask [[9]](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591312/).
+while N95 masks can be effective if properly fit [[7]](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html)
+[[8]](https://www.fda.gov/medical-devices/personal-protective-equipment-infection-control/n95-respirators-and-surgical-masks-face-masks).
+Improvised masks (e.g., cotton) do very little [[9]](https://academic.oup.com/annweh/article/54/7/789/202744).
+Notably, these small droplets are produced even when wearing a surgical mask [[10]](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591312/).
 
 [Rational use of Masks](https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(20)30134-X/fulltext): if there are enough, wear them.  You don't know who might be infected (or if you are) and neither does anyone else.  See also this [NYT article](https://www.nytimes.com/2020/03/27/health/us-coronavirus-face-masks.html).
 

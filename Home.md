@@ -94,13 +94,13 @@ Detailed modeling of droplet production while coughing and talking suggests that
 
 ![[cough exposure plot]](https://github.com/m3v4n5/COVID19/blob/master/exposure_cough.png)
 
-Epidemiological evidence suggests that, long-range airborne transmission is not a dominant mechanism for SARS2 [[2]](https://doi.org/10.1016/j.micinf.2020.01.004).  This does not, however, rule out short-range airborne transmission as demonstrated in influenza transmission in an animal model [searching...].
-There is evidence that SARS2 can survive in aerosol form [[3]](https://www.nejm.org/doi/full/10.1056/NEJMc2004973).
+Epidemiological evidence suggests that, long-range airborne transmission is not a dominant mechanism for SARS2 [[2]](https://doi.org/10.1016/j.micinf.2020.01.004).  This does not, however, rule out short-range airborne transmission as demonstrated in influenza transmission in an animal model [[3]](https://www.pnas.org/content/115/10/E2386).
+There is evidence that SARS2 can survive in aerosol form [[4]](https://www.nejm.org/doi/full/10.1056/NEJMc2004973).
 
-Surgical masks provide poor protection from small droplets [[4]](https://doi.org/10.1016/j.ajic.2007.07.008),
-while N95 masks can be effective if properly fit [[5]](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html).
-Improvised masks (e.g., cotton) do very little [[6]](https://academic.oup.com/annweh/article/54/7/789/202744).
-These small droplets are produced even when wearing a surgical mask [[7]](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591312/).
+Surgical masks provide poor protection from small droplets [[5]](https://doi.org/10.1016/j.ajic.2007.07.008),
+while N95 masks can be effective if properly fit [[6]](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html).
+Improvised masks (e.g., cotton) do very little [[7]](https://academic.oup.com/annweh/article/54/7/789/202744).
+Notably, these small droplets are produced even when wearing a surgical mask [[8]](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591312/).
 
 [Rational use of Masks](https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(20)30134-X/fulltext): if there are enough, wear them.  You don't know who might be infected (or if you are) and neither does anyone else.  See also this [NYT article](https://www.nytimes.com/2020/03/27/health/us-coronavirus-face-masks.html).
 

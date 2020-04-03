@@ -111,8 +111,8 @@ Improvised masks (e.g., cotton) do very little [[13]](https://academic.oup.com/a
 
 
 Furthermore, these small droplets are produced when an infected person coughs even when wearing a surgical mask [[14]](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591312/).
-And while small-droplet transmission is likely the dominant path, large-droplet transmission through the eyes may
- be a secondary route [[15]](https://www.thelancet.com/article/S0140-6736(20)30313-5/fulltext).
+And while small-droplet transmission is likely the dominant path, large-droplet transmission through the eyes
+ is a potential route around an N95 mask [[15]](https://www.thelancet.com/article/S0140-6736(20)30313-5/fulltext).
 
 
 ***

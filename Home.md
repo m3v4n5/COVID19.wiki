@@ -108,7 +108,11 @@ while N95 masks can be effective [[9]](https://doi.org/10.1016/j.jhin.2020.02.02
 [[11]](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html)
 [[12]](https://www.fda.gov/medical-devices/personal-protective-equipment-infection-control/n95-respirators-and-surgical-masks-face-masks).
 Improvised masks (e.g., cotton) do very little [[13]](https://academic.oup.com/annweh/article/54/7/789/202744).
-Notably, these small droplets are produced even when wearing a surgical mask [[14]](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591312/).
+
+
+Furthermore, these small droplets are produced when an infected person coughs even when wearing a surgical mask [[14]](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591312/).
+And while small-droplet transmission is likely the dominant path, large-droplet transmission through the eyes may
+ be a secondary route [[15]](https://www.thelancet.com/article/S0140-6736(20)30313-5/fulltext).
 
 
 ***

@@ -121,6 +121,8 @@ And while small-droplet transmission is likely the dominant path, large-droplet 
 
 [Droplets big and small "DBS" (March 16)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf): clouds of 1-10um droplets (post evaporation) dominate short-range transmission (1m for talking, 2m for coughing)
 
+[Turbulent Viral Jets](https://jamanetwork.com/journals/jama/fullarticle/2763852): local conditions within the jet of a cough may make matters worse
+
 [Vox - questions (March 20)](https://www.vox.com/science-and-health/2020/3/20/21173472/coronavirus-pandemic-unknowns-questions-seasonality-reinfection-covid-19): airborne?
 
 [Stat - airborne? (March 20)](https://www.statnews.com/2020/03/16/coronavirus-can-become-aerosol-doesnt-mean-doomed/): but only sometimes

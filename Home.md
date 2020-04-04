@@ -12,8 +12,6 @@
 
 [Stat - pressure on US healthcare, March 11](https://www.statnews.com/2020/03/10/simple-math-alarming-answers-covid-19/): their math says that by early May, if not before, we will running out of hospital beds.
 
-[Loss of Smell](https://www.nytimes.com/2020/03/22/health/coronavirus-symptoms-smell-taste.html): a telltale symptom of COVID-19?
-
 ***
 ### General Info
 
@@ -54,6 +52,8 @@ Background Info:
 [Diamond Princess](https://www.businessinsider.com/how-diamond-princess-cruise-ship-coronavirus-quarantine-went-wrong-2020-2): What went wrong?  The message: Poor hygiene in isolation allowed for slow spread.  Isolation with no hygienic measures would have been worse, but things could have been done better [[JTM](https://academic.oup.com/jtm/advance-article/doi/10.1093/jtm/taaa030/5766334)], [[IDM](https://www.sciencedirect.com/science/article/pii/S2468042720300063)].
 
 [Frontline Guide for Local Decision-Makers](https://covid-local.org/): stay calm and follow instructions
+
+[Loss of Smell](https://www.nytimes.com/2020/03/22/health/coronavirus-symptoms-smell-taste.html): a telltale symptom of COVID-19?
 
 ***
 ### Treatment

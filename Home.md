@@ -112,9 +112,11 @@ while N95 masks can be effective
 Improvised masks (e.g., cotton) do very little [[13]](https://academic.oup.com/annweh/article/54/7/789/202744).
 
 
-Furthermore, these small droplets are produced when an infected person coughs even when wearing a surgical mask [[14]](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591312/).
+Furthermore, these small droplets are produced when an infected person coughs even when wearing a surgical mask
+[[14](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591312/),
+[15](https://annals.org/aim/fullarticle/2764367/effectiveness-surgical-cotton-masks-blocking-sars-cov-2-controlled-comparison)].
 And while small-droplet transmission is likely the dominant path, large-droplet transmission through the eyes
- is a potential route around an N95 mask [[15]](https://www.thelancet.com/article/S0140-6736(20)30313-5/fulltext).
+ is a potential route around an N95 mask [[16]](https://www.thelancet.com/article/S0140-6736(20)30313-5/fulltext).
 
 
 ***

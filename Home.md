@@ -104,10 +104,11 @@ Surgical masks provide poor protection from small droplets
 [[6](https://doi.org/10.1016/j.ajic.2007.07.008),
 [7](https://www.sciencedirect.com/science/article/abs/pii/S0195670113000698),
 [8](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2190272/)],
-while N95 masks can be effective [[9]](https://doi.org/10.1016/j.jhin.2020.02.021), but only if properly used 
-[[10](https://onlinelibrary.wiley.com/doi/pdf/10.1111/jebm.12381),
-[11](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html),
-[12](https://www.fda.gov/medical-devices/personal-protective-equipment-infection-control/n95-respirators-and-surgical-masks-face-masks)].
+while N95 masks can be effective
+[[9](https://doi.org/10.1016/j.jhin.2020.02.021),
+[10](https://doi.org/10.1093/annhyg/men005)], but only if properly used 
+[[11](https://onlinelibrary.wiley.com/doi/pdf/10.1111/jebm.12381),
+[12](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html)].
 Improvised masks (e.g., cotton) do very little [[13]](https://academic.oup.com/annweh/article/54/7/789/202744).
 
 
@@ -124,10 +125,10 @@ And while small-droplet transmission is likely the dominant path, large-droplet 
 
 [[5] Aerosol and Surface Stability of SARS-CoV-2 (March 2020)](https://www.nejm.org/doi/full/10.1056/NEJMc2004973): 1-3 days on surfaces.  Implies that aerosols are a problem.
 
+[[10] Respiratory Performance Offered by N95 Respirators and Surgical Masks (2008)](https://doi.org/10.1093/annhyg/men005): N95s are much better than surgical masks, which are usually still better than nothing.
+
 [[13] Improvised respirators (2010)](https://academic.oup.com/annweh/article/54/7/789/202744):
 N95 respirators are required if you are dealing with airborne (i.e., sub-2 micron) droplets.  Improvised respirators generally do nothing for these small floating "droplet nuclei".
-
-[Respiratory Performance Offered by N95 Respirators and Surgical Masks (2008)](https://doi.org/10.1093/annhyg/men005): N95s are much better than surgical masks, which are usually still better than nothing.
 
 [Respiratory Protection Provided by N95 Filtering Facepiece Respirators (2007)](https://doi.org/10.1080/15459620500330583): fit matters
 

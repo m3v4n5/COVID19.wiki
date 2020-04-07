@@ -131,6 +131,8 @@ N95 respirators are required if you are dealing with airborne (i.e., sub-2 micro
 
 [Respiratory Protection Provided by N95 Filtering Facepiece Respirators (2007)](https://doi.org/10.1080/15459620500330583): fit matters
 
+[Fitting Characteristics of Eighteen N95 Filtering-Facepiece Respirators (2010)](https://doi.org/10.1080/15459620490433799): fit matters
+
 [Turbulent Viral Jets](https://jamanetwork.com/journals/jama/fullarticle/2763852): local conditions within the jet of a cough may make matters worse
 
 [Rational use of Masks](https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(20)30134-X/fulltext): if there are enough, wear them.  You don't know who might be infected (or if you are) and neither does anyone else.  See also this [NYT article](https://www.nytimes.com/2020/03/27/health/us-coronavirus-face-masks.html).

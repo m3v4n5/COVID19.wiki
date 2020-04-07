@@ -127,7 +127,9 @@ And while small-droplet transmission is likely the dominant path, large-droplet 
 [[13] Improvised respirators (2010)](https://academic.oup.com/annweh/article/54/7/789/202744):
 N95 respirators are required if you are dealing with airborne (i.e., sub-2 micron) droplets.  Improvised respirators generally do nothing for these small floating "droplet nuclei".
 
-[Respiratory Performance Offered by N95 Respirators and Surgical Masks (2008)](https://doi.org/10.1093/annhyg/men005): 
+[Respiratory Performance Offered by N95 Respirators and Surgical Masks (2008)](https://doi.org/10.1093/annhyg/men005): N95s are much better than surgical masks, which are usually still better than nothing.
+
+[Respiratory Protection Provided by N95 Filtering Facepiece Respirators (2007)](https://doi.org/10.1080/15459620500330583): fit matters
 
 [Turbulent Viral Jets](https://jamanetwork.com/journals/jama/fullarticle/2763852): local conditions within the jet of a cough may make matters worse
 

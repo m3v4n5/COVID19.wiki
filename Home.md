@@ -118,11 +118,20 @@ And while small-droplet transmission is likely the dominant path, large-droplet 
 
 ***
 
-[Rational use of Masks](https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(20)30134-X/fulltext): if there are enough, wear them.  You don't know who might be infected (or if you are) and neither does anyone else.  See also this [NYT article](https://www.nytimes.com/2020/03/27/health/us-coronavirus-face-masks.html).
+[[1] Short-range airborne route dominates exposure of respiratory infection during close contact (March 2020)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf): clouds of 1-10um droplets (post evaporation) dominate short-range transmission (1m for talking, 2m for coughing)
 
-[Droplets big and small "DBS" (March 16)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf): clouds of 1-10um droplets (post evaporation) dominate short-range transmission (1m for talking, 2m for coughing)
+[[3] Defining the sizes of airborne particles that mediate influenza transmission in ferrets (2018)](https://www.pnas.org/content/115/10/E2386): "Interestingly, none of the recipient ferrets (0 of 6) exposed to particles that passed through the 1.0-µm impactor shed virus or showed seroconversion."
+
+[[5] Aerosol and Surface Stability of SARS-CoV-2 (March 2020)](https://www.nejm.org/doi/full/10.1056/NEJMc2004973): 1-3 days on surfaces.  Implies that aerosols are a problem.
+
+[[13] Improvised respirators (2010)](https://academic.oup.com/annweh/article/54/7/789/202744):
+N95 respirators are required if you are dealing with airborne (i.e., sub-2 micron) droplets.  Improvised respirators generally do nothing for these small floating "droplet nuclei".
+
+[Respiratory Performance Offered by N95 Respirators and Surgical Masks (2008)](https://doi.org/10.1093/annhyg/men005): 
 
 [Turbulent Viral Jets](https://jamanetwork.com/journals/jama/fullarticle/2763852): local conditions within the jet of a cough may make matters worse
+
+[Rational use of Masks](https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(20)30134-X/fulltext): if there are enough, wear them.  You don't know who might be infected (or if you are) and neither does anyone else.  See also this [NYT article](https://www.nytimes.com/2020/03/27/health/us-coronavirus-face-masks.html).
 
 [Vox - questions (March 20)](https://www.vox.com/science-and-health/2020/3/20/21173472/coronavirus-pandemic-unknowns-questions-seasonality-reinfection-covid-19): airborne?
 
@@ -131,8 +140,6 @@ And while small-droplet transmission is likely the dominant path, large-droplet 
 [Medlinks - airborne? (March 20)](https://www.mdlinx.com/internal-medicine/article/6487): sort of
 
 [NPR Viral Half-life](https://www.npr.org/sections/health-shots/2020/03/14/811609026/the-new-coronavirus-can-live-on-surfaces-for-2-3-days-heres-how-to-clean-them): how to clean
-
-[NEJM Viral Half-life](https://www.nejm.org/doi/full/10.1056/NEJMc2004973): implies that aerosols are a problem.
 
 [WHO Guidance](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/technical-guidance/infection-prevention-and-control) on [Rational Gear Use (PPE)](https://apps.who.int/iris/bitstream/handle/10665/331215/WHO-2019-nCov-IPCPPE_use-2020.1-eng.pdf) and [Masks](https://www.who.int/publications-detail/advice-on-the-use-of-masks-in-the-community-during-home-care-and-in-healthcare-settings-in-the-context-of-the-novel-coronavirus-(2019-ncov)-outbreak): "Based on the available evidence, the COVID-19 virus is transmitted between people through close contact and
 droplets, not by airborne transmission." No reference given.
@@ -152,10 +159,7 @@ droplets, not by airborne transmission." No reference given.
 [Surgical Masks](https://www.sciencedirect.com/topics/medicine-and-dentistry/surgical-mask): a general safety discussion
 
 [Infectious droplet sizes](https://royalsocietypublishing.org/doi/10.1098/rsif.2013.0560):
-The message: it is complicated, and we don't really know what size droplets are produced or important vectors.  It is clear that large droplets (> about 50 micros) will be roughly ballistic, and thus have relatively short range (and can contaminate surfaces).  Small droplets, on the other hand, change size rapidly (in seconds) while in flight due to evaporation.  They can become stable at a small size (even sub-micron), and then float around for a while. [(see also DBS)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf)
-
-[Improvised respirators from 2010 (post-SARS)](https://academic.oup.com/annweh/article/54/7/789/202744):
-N95 respirators are required if you are dealing with airborne (i.e., sub-2 micron) droplets.  Improvised respirators generally do nothing for these small floating "droplet nuclei".
+The message: it is complicated, and we don't really know what size droplets are produced or important vectors.  It is clear that large droplets (> about 50 micros) will be roughly ballistic, and thus have relatively short range (and can contaminate surfaces).  Small droplets, on the other hand, change size rapidly (in seconds) while in flight due to evaporation.  They can become stable at a small size (even sub-micron), and then float around for a while. [(see also 1)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf)
 
 [Respirator Types](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html):
 N95 is the minimum requirement for airborne protection.  Better ones are N99, N100, P95... where the number refers to the fraction of 0.3 micron (and above) particles removed.  P types also remove oils.

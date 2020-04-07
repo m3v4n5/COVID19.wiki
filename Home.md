@@ -136,16 +136,20 @@ N95 respirators are required if you are dealing with airborne (i.e., sub-2 micro
 
 [Turbulent Viral Jets](https://jamanetwork.com/journals/jama/fullarticle/2763852): local conditions within the jet of a cough may make matters worse
 
+[Commentary on aerosol transmission](https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-019-3707-y): includes review of transmission mechanisms, and desiccation of droplets to form aerosols.  [(see also DBS)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf)
+
+[Infectious droplet sizes](https://royalsocietypublishing.org/doi/10.1098/rsif.2013.0560):
+The message: it is complicated, and we don't really know what size droplets are produced or important vectors.  It is clear that large droplets (> about 50 micros) will be roughly ballistic, and thus have relatively short range (and can contaminate surfaces).  Small droplets, on the other hand, change size rapidly (in seconds) while in flight due to evaporation.  They can become stable at a small size (even sub-micron), and then float around for a while. (see also [[1](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf)])
+
 [Rational use of Masks](https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(20)30134-X/fulltext): if there are enough, wear them.  You don't know who might be infected (or if you are) and neither does anyone else.  See also this [NYT article](https://www.nytimes.com/2020/03/27/health/us-coronavirus-face-masks.html).
 
-[Vox - questions (March 20)](https://www.vox.com/science-and-health/2020/3/20/21173472/coronavirus-pandemic-unknowns-questions-seasonality-reinfection-covid-19): airborne?
+[Surgical Masks](https://www.sciencedirect.com/topics/medicine-and-dentistry/surgical-mask): a general safety discussion
 
-[Stat - airborne? (March 20)](https://www.statnews.com/2020/03/16/coronavirus-can-become-aerosol-doesnt-mean-doomed/): but only sometimes
+[Respirator Types](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html):
+N95 is the minimum requirement for airborne protection.  Better ones are N99, N100, P95... where the number refers to the fraction of 0.3 micron (and above) particles removed.  P types also remove oils.
 
-[Medlinks - airborne? (March 20)](https://www.mdlinx.com/internal-medicine/article/6487): sort of
-
-[NPR Viral Half-life](https://www.npr.org/sections/health-shots/2020/03/14/811609026/the-new-coronavirus-can-live-on-surfaces-for-2-3-days-heres-how-to-clean-them): how to clean
-
+Secondary message: the seal is the whole point.  If it leaks, it won't work well.  And this is why typical "surgical masks" don't do the job.  (On the above CDC page, follow the "CFR 1910.134 Appendix B-1" link and search for "User Seal Check Procedures (Mandatory)" for more info, or checkout this [CDC infographic](https://www.cdc.gov/niosh/npptl/pdfs/FacialHairWmask11282017-508.pdf).
+Yes, someone at the CDC documented all known styles of facial hair, including the Zappa, the Zorro and the Fu Manchu.)
 [WHO Guidance](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/technical-guidance/infection-prevention-and-control) on [Rational Gear Use (PPE)](https://apps.who.int/iris/bitstream/handle/10665/331215/WHO-2019-nCov-IPCPPE_use-2020.1-eng.pdf) and [Masks](https://www.who.int/publications-detail/advice-on-the-use-of-masks-in-the-community-during-home-care-and-in-healthcare-settings-in-the-context-of-the-novel-coronavirus-(2019-ncov)-outbreak): "Based on the available evidence, the COVID-19 virus is transmitted between people through close contact and
 droplets, not by airborne transmission." No reference given.
 
@@ -153,7 +157,7 @@ droplets, not by airborne transmission." No reference given.
 
 [Wuhan Bus Study, Mar 6](https://www.scmp.com/news/china/science/article/3074351/coronavirus-can-travel-twice-far-official-safe-distance-and-stay): Claims that transmission is aerosol, but the study appears to ignore fomites (transmission via surfaces).  Their claim of aerosol transmission also seems contrary to their statement that masks (presumably not N95) are effective.
 
-[Commentary on aerosol transmission](https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-019-3707-y): includes review of transmission mechanisms, and desiccation of droplets to form aerosols.  [(see also DBS)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf)
+[NPR Viral Half-life](https://www.npr.org/sections/health-shots/2020/03/14/811609026/the-new-coronavirus-can-live-on-surfaces-for-2-3-days-heres-how-to-clean-them): how to clean
 
 [SARS-CoV-2 on Surfaces: review](https://www.journalofhospitalinfection.com/article/S0195-6701(20)30046-3/fulltext): figure 3 days to be safe.  And here is an older study of [SAR1 from 2010](https://academic.oup.com/cid/article/41/7/e67/310340).
 
@@ -161,16 +165,11 @@ droplets, not by airborne transmission." No reference given.
 
 [Wash your veggies?](https://www.producebluebook.com/2020/03/11/coronavirus-doesnt-change-produce-washing-rules/#): just with water, as usual.
 
-[Surgical Masks](https://www.sciencedirect.com/topics/medicine-and-dentistry/surgical-mask): a general safety discussion
+[Vox - questions (March 20)](https://www.vox.com/science-and-health/2020/3/20/21173472/coronavirus-pandemic-unknowns-questions-seasonality-reinfection-covid-19): airborne?
 
-[Infectious droplet sizes](https://royalsocietypublishing.org/doi/10.1098/rsif.2013.0560):
-The message: it is complicated, and we don't really know what size droplets are produced or important vectors.  It is clear that large droplets (> about 50 micros) will be roughly ballistic, and thus have relatively short range (and can contaminate surfaces).  Small droplets, on the other hand, change size rapidly (in seconds) while in flight due to evaporation.  They can become stable at a small size (even sub-micron), and then float around for a while. [(see also 1)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf)
+[Stat - airborne? (March 20)](https://www.statnews.com/2020/03/16/coronavirus-can-become-aerosol-doesnt-mean-doomed/): but only sometimes
 
-[Respirator Types](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html):
-N95 is the minimum requirement for airborne protection.  Better ones are N99, N100, P95... where the number refers to the fraction of 0.3 micron (and above) particles removed.  P types also remove oils.
-
-Secondary message: the seal is the whole point.  If it leaks, it won't work well.  And this is why typical "surgical masks" don't do the job.  (On the above CDC page, follow the "CFR 1910.134 Appendix B-1" link and search for "User Seal Check Procedures (Mandatory)" for more info, or checkout this [CDC infographic](https://www.cdc.gov/niosh/npptl/pdfs/FacialHairWmask11282017-508.pdf).
-Yes, someone at the CDC documented all known styles of facial hair, including the Zappa, the Zorro and the Fu Manchu.)
+[Medlinks - airborne? (March 20)](https://www.mdlinx.com/internal-medicine/article/6487): sort of
 
 ***
 ### Journal & Society homepages on COVID-19

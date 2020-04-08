@@ -123,7 +123,7 @@ And while small-droplet transmission is likely the dominant path, large-droplet 
 
 ***
 
-[[1] Short-range airborne route dominates exposure of respiratory infection during close contact (March 2020)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf): clouds of 1-10um droplets (post evaporation) dominate short-range transmission (1m for talking, 2m for coughing)
+[[1] Short-range airborne route dominates exposure of respiratory infection during close contact (March 2020)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf): clouds of 1-10um droplets (post evaporation) dominate short-range transmission (1m for talking, 2m for coughing).  See also [this video](https://www.youtube.com/watch?v=vBvFkQizTT4), and [this MIT research](https://edition.pagesuite.com/popovers/dynamic_article_popover.aspx?artguid=52dc3825-31e7-400d-87ed-02b4f47f9368&appid=1165). 
 
 [[3] Defining the sizes of airborne particles that mediate influenza transmission in ferrets (2018)](https://www.pnas.org/content/115/10/E2386): "Interestingly, none of the recipient ferrets (0 of 6) exposed to particles that passed through the 1.0-µm impactor shed virus or showed seroconversion."
 

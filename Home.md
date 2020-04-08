@@ -109,14 +109,16 @@ while N95 masks can be effective
 [10](https://doi.org/10.1093/annhyg/men005)], but only if properly used 
 [[11](https://onlinelibrary.wiley.com/doi/pdf/10.1111/jebm.12381),
 [12](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html)].
-Improvised masks (e.g., cotton) do very little [[13]](https://academic.oup.com/annweh/article/54/7/789/202744).
+Improvised masks (e.g., cotton) do very little
+[[13](https://academic.oup.com/annweh/article/54/7/789/202744),
+[14](https://www.researchgate.net/publication/258525804_Testing_the_Efficacy_of_Homemade_Masks_Would_They_Protect_in_an_Influenza_Pandemic)].
 
 
 Furthermore, these small droplets are produced when an infected person coughs even when wearing a surgical mask
-[[14](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591312/),
-[15](https://annals.org/aim/fullarticle/2764367/effectiveness-surgical-cotton-masks-blocking-sars-cov-2-controlled-comparison)].
+[[15](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591312/),
+[16](https://annals.org/aim/fullarticle/2764367/effectiveness-surgical-cotton-masks-blocking-sars-cov-2-controlled-comparison)].
 And while small-droplet transmission is likely the dominant path, large-droplet transmission through the eyes
- is a potential route around an N95 mask [[16]](https://www.thelancet.com/article/S0140-6736(20)30313-5/fulltext).
+ is a potential route around an N95 mask [[17]](https://www.thelancet.com/article/S0140-6736(20)30313-5/fulltext).
 
 
 ***

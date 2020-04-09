@@ -134,7 +134,8 @@ And while small-droplet transmission is likely the dominant path, large-droplet 
 [[10] Respiratory Performance Offered by N95 Respirators and Surgical Masks (2008)](https://doi.org/10.1093/annhyg/men005): N95s are much better than surgical masks, which are usually still better than nothing.
 
 [[13] Improvised respirators (2010)](https://academic.oup.com/annweh/article/54/7/789/202744):
-N95 respirators are required if you are dealing with airborne (i.e., sub-2 micron) droplets.  Improvised respirators generally do nothing for these small floating "droplet nuclei".
+N95 respirators are required if you are dealing with airborne (i.e., sub-2 micron) droplets.  Improvised respirators generally do nothing for these small floating "droplet nuclei".  See also this
+[NYT article](https://www.nytimes.com/article/coronavirus-homemade-mask-material-DIY-face-mask-ppe.html)
 
 [Respiratory Protection Provided by N95 Filtering Facepiece Respirators (2007)](https://doi.org/10.1080/15459620500330583): fit matters
 
@@ -167,7 +168,7 @@ droplets, not by airborne transmission." No reference given.
 
 [SARS-CoV-2 on Surfaces: review](https://www.journalofhospitalinfection.com/article/S0195-6701(20)30046-3/fulltext): figure 3 days to be safe.  And here is an older study of [SAR1 from 2010](https://academic.oup.com/cid/article/41/7/e67/310340).
 
-[Flu virus and Sunlight](https://doi-org.libproxy.mit.edu/10.1111/j.1751-1097.2007.00177.x): in the summer, a few hours in the sun is good enough.  At the equinox at ~40 degrees latitude, you need a day.  In the winter at this latitude, forget it.
+[Flu virus and Sunlight](https://doi-org.libproxy.mit.edu/10.1111/j.1751-1097.2007.00177.x): in the summer, a few hours in the sun is good enough.  At the equinox at ~40 degrees latitude, you need a day.  In the winter at this latitude, forget it.  See also [this study](https://doi.org/10.1016/j.ajic.2018.02.018) on respirator sterilization.
 
 [Wash your veggies?](https://www.producebluebook.com/2020/03/11/coronavirus-doesnt-change-produce-washing-rules/#): just with water, as usual.
 

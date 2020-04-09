@@ -118,7 +118,9 @@ Furthermore, these small droplets are produced when an infected person coughs ev
 [[15](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591312/),
 [16](https://annals.org/aim/fullarticle/2764367/effectiveness-surgical-cotton-masks-blocking-sars-cov-2-controlled-comparison)].
 And while small-droplet transmission is likely the dominant path, large-droplet transmission through the eyes
- is a potential route around an N95 mask [[17]](https://www.thelancet.com/article/S0140-6736(20)30313-5/fulltext).
+ is a potential route around an N95 mask
+[[17](https://www.thelancet.com/article/S0140-6736(20)30313-5/fulltext),
+[18](https://doi.org/10.1101/2020.02.26.20027938)].
 
 
 ***

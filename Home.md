@@ -180,6 +180,12 @@ droplets, not by airborne transmission." No reference given.
 
 [Medlinks - airborne? (March 20)](https://www.mdlinx.com/internal-medicine/article/6487): sort of
 
+General Transmission Info:
+  * [Transmission of SARS and MERS coronaviruses and influenza virus](http://dx.doi.org/10.1016/j.jhin.2015.08.027): surface transmission in healthcare.  A good source of references.
+  * [Informing Optimal Environmental Influenza Interventions](https://doi.org/10.1371/journal.pcbi.1000969): a model of multiple infection modes
+  * [Transmission of influenza A in human beings](https://doi.org/10.1016/S1473-3099(07)70029-4): literature review
+  * [Significance of Fomites in the Spread of Respiratory and Enteric Viral Disease](https://aem.asm.org/content/73/6/1687): all about surface transmission
+
 ***
 ### Journal & Society homepages on COVID-19
   * [CDC](https://www.cdc.gov/coronavirus/index.html)

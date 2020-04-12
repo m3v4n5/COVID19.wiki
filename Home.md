@@ -37,6 +37,7 @@ Maps and Graphs:
 
 
 Background Info:
+  * [Spread of COVID-19 Virus from Infected Patients, Antibody Response, and Interpretation of Laboratory Testing](https://nam.edu/spread-of-covid-19-virus-from-infected-patients-antibody-response-and-interpretation-of-laboratory-testing-examined-in-new-rapid-responses-to-government-from-standing-committee-on-emerging-infectiou/): Examined in New Rapid Responses to Government from Standing Committee on Emerging Infectious Diseases
   * [**WHO visits China**](https://www.nytimes.com/2020/03/04/health/coronavirus-china-aylward.html): many lessons learned.
   * [Kaiser, March 5](https://khn.org/morning-breakout/lessons-from-chinas-response-aggressive-measures-work-move-medical-care-online-isolate-infected-quickly/): lessons learned in China
   * [EMCRIT](https://emcrit.org/ibcc/covid19/): A lot of information here.
@@ -51,7 +52,7 @@ Background Info:
 
 [Rational use of Masks](https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(20)30134-X/fulltext): if there are enough, wear them.  You don't know who might be infected (or if you are) and neither does anyone else.  See also this [NYT article](https://www.nytimes.com/2020/03/27/health/us-coronavirus-face-masks.html).
 
-[Will Summer help?](https://ccdd.hsph.harvard.edu/will-covid-19-go-away-on-its-own-in-warmer-weather/): probably not
+[Will Summer help?](https://ccdd.hsph.harvard.edu/will-covid-19-go-away-on-its-own-in-warmer-weather/): probably not.  See also [NAH](https://nam.edu/potential-effects-of-seasonal-and-temperature-changes-on-spread-of-covid-19-examined-in-new-rapid-response-to-government-from-standing-committee-on-emerging-infectious-diseases/) study.
 
 [Fatality vs. Age](https://www.medrxiv.org/content/10.1101/2020.03.04.20031104v1): the message is that this looks bad for the elderly, reaching 36% fatality rate for people over 80.
 
@@ -160,6 +161,8 @@ The message: it is complicated, and we don't really know what size droplets are 
 
 [Rational use of Masks](https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(20)30134-X/fulltext): if there are enough, wear them.  You don't know who might be infected (or if you are) and neither does anyone else.  See also this [NYT article](https://www.nytimes.com/2020/03/27/health/us-coronavirus-face-masks.html).
 
+[Effectiveness of Homemade Fabric Masks](https://nam.edu/effectiveness-of-homemade-fabric-masks-to-protect-others-from-spread-of-covid-19-examined-in-new-rapid-response-to-government-from-standing-committee-on-emerging-infectious-diseases/):
+
 [Surgical Masks](https://www.sciencedirect.com/topics/medicine-and-dentistry/surgical-mask): a general safety discussion
 
 [Respirator Types](https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html):
@@ -198,6 +201,7 @@ General Transmission Info:
 ### Journal & Society homepages on COVID-19
   * [CDC](https://www.cdc.gov/coronavirus/index.html)
   * [WHO](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) literature search [page](https://www.who.int/emergencies/diseases/novel-coronavirus-2019/global-research-on-novel-coronavirus-2019-ncov)
+  * [NAM](https://nam.edu/news/): National Academy of Medicine News
   * [JAMA](https://jamanetwork.com/journals/jama/pages/coronavirus-alert)
   * [LANCET](https://www.thelancet.com/coronavirus)
   * [NEJM](https://www.nejm.org/coronavirus)

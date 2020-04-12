@@ -2,6 +2,11 @@
 
 ***
 ### News
+
+[COVID Analytics](http://www.covidanalytics.io/): a collection of COVID info and updated data
+
+[COVID Near You](https://covidnearyou.org/): give some data about your COVID status
+
 [RNA Extraction Kits for COVID-19 Tests Are in Short Supply in US](https://www.the-scientist.com/news-opinion/rna-extraction-kits-for-covid-19-tests-are-in-short-supply-in-us-67250): lack of access to virus samples, and test kits, PCR reagent.  (Related articles in [the Atlantic](https://amp.theatlantic.com/amp/article/607954/) and [Wired](https://www.wired.com/story/everything-you-need-to-know-about-coronavirus-testing/amp).)
 
 [Supply Chain Outlook](http://news.mit.edu/2020/sheffi-global-supply-chain-covid-19-0325): across industries, here is what to expect.
@@ -21,6 +26,7 @@ Updated Regularly:
   * [Phylogenetic analysis of the virus and its global spread](https://nextstrain.org/ncov):  The [narrative slide deck](https://nextstrain.org/ncov) they created is more approachable while still allowing you to interact with the data.
 
 Maps and Graphs:
+  * [COVID Analytics](http://www.covidanalytics.io/): a collection of COVID info and updated data
   * [COVID Tracking USA](https://covidtracking.com/data/): total and state-by-state breakdown
   * [Johns Hopkins](https://systems.jhu.edu/research/public-health/ncov/) [COVID-19 Map](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
   * [Financial Times - Coronavirus tracked](https://www.ft.com/coronavirus-latest): the latest figures as the pandemic spreads

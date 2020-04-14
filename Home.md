@@ -162,7 +162,7 @@ The message: it is complicated, and we don't really know what size droplets are 
 
 [Rational use of Masks](https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(20)30134-X/fulltext): if there are enough, wear them.  You don't know who might be infected (or if you are) and neither does anyone else.  See also this [NYT article](https://www.nytimes.com/2020/03/27/health/us-coronavirus-face-masks.html).
 
-[Effectiveness of Homemade Fabric Masks](https://nam.edu/effectiveness-of-homemade-fabric-masks-to-protect-others-from-spread-of-covid-19-examined-in-new-rapid-response-to-government-from-standing-committee-on-emerging-infectious-diseases/):
+[Effectiveness of Homemade Fabric Masks](https://nam.edu/effectiveness-of-homemade-fabric-masks-to-protect-others-from-spread-of-covid-19-examined-in-new-rapid-response-to-government-from-standing-committee-on-emerging-infectious-diseases/): no evidence for filtration, but what about [cough/sneeze momentum](https://jamanetwork.com/journals/jama/fullarticle/2763852)?  The National Academy of Medicine seems sort of useless.
 
 [Surgical Masks](https://www.sciencedirect.com/topics/medicine-and-dentistry/surgical-mask): a general safety discussion
 

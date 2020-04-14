@@ -63,7 +63,7 @@ Background Info:
 
 [Frontline Guide for Local Decision-Makers](https://covid-local.org/): stay calm and follow instructions
 
-[Loss of Smell](https://www.nytimes.com/2020/03/22/health/coronavirus-symptoms-smell-taste.html): a telltale symptom of COVID-19?
+[Loss of Smell](https://www.nytimes.com/2020/03/22/health/coronavirus-symptoms-smell-taste.html): a telltale symptom of COVID-19?  [Occasionally](https://jamanetwork.com/journals/jamaotolaryngology/fullarticle/2764417).
 
 ***
 ### Treatment

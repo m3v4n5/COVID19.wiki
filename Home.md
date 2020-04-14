@@ -149,6 +149,8 @@ And while small-droplet transmission is likely the dominant path, large-droplet 
 N95 respirators are required if you are dealing with airborne (i.e., sub-2 micron) droplets.  Improvised respirators generally do nothing for these small floating "droplet nuclei".  See also this
 [NYT article](https://www.nytimes.com/article/coronavirus-homemade-mask-material-DIY-face-mask-ppe.html)
 
+[Efficacy of face mask in preventing respiratory virus transmission](https://www.medrxiv.org/content/10.1101/2020.04.03.20051649v1.full.pdf): review of mask studies.  Result: masks work, at the factor of 2 level.
+
 [Respiratory Protection Provided by N95 Filtering Facepiece Respirators (2007)](https://doi.org/10.1080/15459620500330583): fit matters
 
 [Fitting Characteristics of Eighteen N95 Filtering-Facepiece Respirators (2010)](https://doi.org/10.1080/15459620490433799): fit matters

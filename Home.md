@@ -153,7 +153,7 @@ N95 respirators are required if you are dealing with airborne (i.e., sub-2 micro
 
 [Fitting Characteristics of Eighteen N95 Filtering-Facepiece Respirators (2010)](https://doi.org/10.1080/15459620490433799): fit matters
 
-[Turbulent Viral Jets](https://jamanetwork.com/journals/jama/fullarticle/2763852): local conditions within the jet of a cough may make matters worse
+[Turbulent Viral Jets](https://jamanetwork.com/journals/jama/fullarticle/2763852): local conditions within the jet of a cough may make matters worse.  Not interesting in itself, but the [research group](https://lbourouiba.mit.edu/research) looks interesting.
 
 [Commentary on aerosol transmission](https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-019-3707-y): includes review of transmission mechanisms, and desiccation of droplets to form aerosols.  [(see also DBS)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf)
 

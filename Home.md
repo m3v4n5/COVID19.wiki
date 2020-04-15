@@ -223,6 +223,7 @@ General Transmission Info:
   * [ESICM](https://www.esicm.org/resources/coronavirus-public-health-emergency/)
   * [AMA](https://www.ama-assn.org/topics/coronavirus-covid-19)
   * [medRxiv](https://connect.medrxiv.org/relate/content/181)
+  * [elsevier](https://www.elsevier.com/connect/coronavirus-information-center)
 
 ### Other People's Research Pages
   * [Dawn's Zotero](https://www.zotero.org/groups/2464988/covid-19/collections/3YB55FAW)

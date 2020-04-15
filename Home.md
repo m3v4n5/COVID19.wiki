@@ -222,6 +222,7 @@ General Transmission Info:
   * [BMJ](https://www.bmj.com/coronavirus)
   * [ESICM](https://www.esicm.org/resources/coronavirus-public-health-emergency/)
   * [AMA](https://www.ama-assn.org/topics/coronavirus-covid-19)
+  * [medRxiv](https://connect.medrxiv.org/relate/content/181)
 
 ### Other People's Research Pages
   * [Dawn's Zotero](https://www.zotero.org/groups/2464988/covid-19/collections/3YB55FAW)

@@ -157,7 +157,18 @@ N95 respirators are required if you are dealing with airborne (i.e., sub-2 micro
 
 [Turbulent Viral Jets](https://jamanetwork.com/journals/jama/fullarticle/2763852): local conditions within the jet of a cough may make matters worse.  Not interesting in itself, but the [research group](https://lbourouiba.mit.edu/research) looks interesting.
 
-[Commentary on aerosol transmission](https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-019-3707-y): includes review of transmission mechanisms, and desiccation of droplets to form aerosols.  [(see also DBS)](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf)
+[The Trillion Dollar Question (NYT, April 14)](https://www.nytimes.com/2020/04/14/health/coronavirus-six-feet.html): aerosol, or not?  Some useful turbulent-jet refs and an
+[animation](https://www.nytimes.com/interactive/2020/04/14/science/coronavirus-transmission-cough-6-feet-ar-ul.html).
+Also points to [Prof. Milton](https://sph.umd.edu/people/donald-milton) who has some interesting articles.
+
+[A physicist view of the airborne infection](https://arxiv.org/abs/2003.13689): need to read
+
+[Respiratory virus shedding in exhaled breath and efficacy of face masks](https://www.nature.com/articles/s41591-020-0843-2): need to read
+
+[Transmission Potential of SARS-CoV-2 in Viral Shedding](https://www.medrxiv.org/content/10.1101/2020.03.23.20039446v2):
+Observed at the University of Nebraska Medical Center. need to read
+
+[Commentary on aerosol transmission](https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-019-3707-y): includes review of transmission mechanisms, and desiccation of droplets to form aerosols.  (See also [[1]](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf))
 
 [Infectious droplet sizes](https://royalsocietypublishing.org/doi/10.1098/rsif.2013.0560):
 The message: it is complicated, and we don't really know what size droplets are produced or important vectors.  It is clear that large droplets (> about 50 micros) will be roughly ballistic, and thus have relatively short range (and can contaminate surfaces).  Small droplets, on the other hand, change size rapidly (in seconds) while in flight due to evaporation.  They can become stable at a small size (even sub-micron), and then float around for a while. (see also [[1](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf)])

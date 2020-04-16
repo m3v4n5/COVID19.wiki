@@ -170,6 +170,8 @@ Observations at the University of Nebraska Medical Center.  **Great article** wi
 
 [Indoor transmission of SARS-CoV-2](https://www.medrxiv.org/content/10.1101/2020.04.04.20053058v1.full): the vast majority of outbreaks occur in indoor spaces
 
+[WHO on aerosols](https://www.who.int/news-room/commentaries/detail/modes-of-transmission-of-virus-causing-covid-19-implications-for-ipc-precaution-recommendations): lots of refs
+
 [Commentary on aerosol transmission](https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-019-3707-y): includes review of transmission mechanisms, and desiccation of droplets to form aerosols.  (See also [[1]](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf))
 
 [Infectious droplet sizes](https://royalsocietypublishing.org/doi/10.1098/rsif.2013.0560):

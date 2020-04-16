@@ -157,6 +157,9 @@ N95 respirators are required if you are dealing with airborne (i.e., sub-2 micro
 
 [Turbulent Viral Jets](https://jamanetwork.com/journals/jama/fullarticle/2763852): local conditions within the jet of a cough may make matters worse.  Not interesting in itself, but the [research group](https://lbourouiba.mit.edu/research) looks interesting.
 
+[NHK Microdroplet Video](https://www.youtube.com/watch?v=vBvFkQizTT4) or [here](https://www3.nhk.or.jp/nhkworld/en/news/ataglance/845/):
+why can't I find a corresponding paper?
+
 [The Trillion Dollar Question (NYT, April 14)](https://www.nytimes.com/2020/04/14/health/coronavirus-six-feet.html): aerosol, or not?  Some useful turbulent-jet refs and an
 [animation](https://www.nytimes.com/interactive/2020/04/14/science/coronavirus-transmission-cough-6-feet-ar-ul.html).
 Also points to [Prof. Milton](https://sph.umd.edu/people/donald-milton) who has some interesting articles.

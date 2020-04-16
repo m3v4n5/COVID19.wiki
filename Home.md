@@ -168,7 +168,7 @@ Also points to [Prof. Milton](https://sph.umd.edu/people/donald-milton) who has 
 [Transmission Potential of SARS-CoV-2 in Viral Shedding](https://www.medrxiv.org/content/10.1101/2020.03.23.20039446v2):
 Observations at the University of Nebraska Medical Center.  **Great article** with clear evidence of surface contamination and viral presence in aerosols.  Tons of useful references.
 
-[Indoor transmission of SARS-CoV-2](https://www.medrxiv.org/content/10.1101/2020.04.04.20053058v1.full): need to read
+[Indoor transmission of SARS-CoV-2](https://www.medrxiv.org/content/10.1101/2020.04.04.20053058v1.full): the vast majority of outbreaks occur in indoor spaces
 
 [Commentary on aerosol transmission](https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-019-3707-y): includes review of transmission mechanisms, and desiccation of droplets to form aerosols.  (See also [[1]](https://www.medrxiv.org/content/10.1101/2020.03.16.20037291v1.full.pdf))
 
